@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-02T16:00:41+09:00",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03T20:42:42+09:00",
+  "as_of": "2026-12-03",
   "source_notes": [
     "株価・基本指標: Yahoo Finance（yfinance）",
     "適時開示: TDnet公開情報"
@@ -9,23 +9,23 @@
   "market": [
     {
       "label": "日経平均",
-      "value": 60632.73,
-      "change_1d_pct": 0.46
+      "value": 61609.898,
+      "change_1d_pct": 1.61
     },
     {
       "label": "TOPIX連動ETF",
-      "value": 411.9,
-      "change_1d_pct": 0.22
+      "value": 418.8,
+      "change_1d_pct": 1.68
     },
     {
       "label": "東証グロース250連動ETF",
-      "value": 548.2,
-      "change_1d_pct": 1.07
+      "value": 570.9,
+      "change_1d_pct": 4.14
     },
     {
       "label": "ドル円",
-      "value": 160.843,
-      "change_1d_pct": 0.77
+      "value": 160.391,
+      "change_1d_pct": -0.2
     }
   ],
   "watchlist_count": 11,
@@ -35,240 +35,240 @@
       "code": "6098",
       "name": "リクルートホールディングス",
       "symbol": "6098.T",
-      "price": 17860.0,
-      "change_1d_pct": 3.63,
+      "price": 17280.0,
+      "change_1d_pct": -3.25,
       "ma13w": 17279.62,
       "ma26w": 15108.85,
       "golden_cross_active": true,
       "return_13w_pct": -6.11,
       "relative_topix_13w_pct": 0.98,
-      "distance_52w_high_pct": -6.98,
+      "distance_52w_high_pct": -10.0,
       "fundamentals": {
         "revenue_growth": 0.197,
         "earnings_growth": 0.678,
         "roe": 0.39708,
         "margin": 0.21504,
-        "pe": 38.085896,
-        "pb": 13.537584,
+        "pe": 36.849064,
+        "pb": 13.097954,
         "sector": "Communication Services"
       },
       "scores": {
-        "total": 66.6,
+        "total": 67.0,
         "growth": 67.6,
         "profitability": 86.5,
         "momentum": 75.7,
-        "valuation": 10.8
-      }
-    },
-    {
-      "code": "8306",
-      "name": "三菱ＵＦＪフィナンシャル・グループ",
-      "symbol": "8306.T",
-      "price": 3295.0,
-      "change_1d_pct": 0.64,
-      "ma13w": 3455.23,
-      "ma26w": 3454.73,
-      "golden_cross_active": true,
-      "return_13w_pct": -11.6,
-      "relative_topix_13w_pct": -4.52,
-      "distance_52w_high_pct": -13.27,
-      "fundamentals": {
-        "revenue_growth": 0.21,
-        "earnings_growth": 0.114,
-        "roe": 0.09552,
-        "margin": 0.46217,
-        "pe": 13.506312,
-        "pb": 1.6269138,
-        "sector": "Financial Services"
-      },
-      "scores": {
-        "total": 63.7,
-        "growth": 35.1,
-        "profitability": 83.8,
-        "momentum": 62.2,
-        "valuation": 81.1
-      }
-    },
-    {
-      "code": "6857",
-      "name": "アドバンテスト",
-      "symbol": "6857.T",
-      "price": 27860.0,
-      "change_1d_pct": -0.71,
-      "ma13w": 32484.23,
-      "ma26w": 31881.54,
-      "golden_cross_active": true,
-      "return_13w_pct": -24.51,
-      "relative_topix_13w_pct": -17.43,
-      "distance_52w_high_pct": -33.43,
-      "fundamentals": {
-        "revenue_growth": 0.817,
-        "earnings_growth": 1.45,
-        "roe": 0.65352,
-        "margin": 0.49997002,
-        "pe": 35.35847,
-        "pb": 17.5644,
-        "sector": "Technology"
-      },
-      "scores": {
-        "total": 63.1,
-        "growth": 94.6,
-        "profitability": 100.0,
-        "momentum": 37.8,
-        "valuation": 8.1
+        "valuation": 13.5
       }
     },
     {
       "code": "8058",
       "name": "三菱商事",
       "symbol": "8058.T",
-      "price": 5288.0,
-      "change_1d_pct": -0.97,
+      "price": 5422.0,
+      "change_1d_pct": 2.53,
       "ma13w": 4892.85,
       "ma26w": 4781.38,
       "golden_cross_active": true,
       "return_13w_pct": 9.11,
       "relative_topix_13w_pct": 16.2,
-      "distance_52w_high_pct": -10.1,
+      "distance_52w_high_pct": -7.82,
       "fundamentals": {
         "revenue_growth": 0.183,
         "earnings_growth": 1.187,
         "roe": 0.11677,
         "margin": 0.030769998,
-        "pe": 18.281763,
-        "pb": 1.9775972,
+        "pe": 18.915054,
+        "pb": 2.0277104,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 62.9,
+        "total": 64.2,
         "growth": 86.5,
         "profitability": 13.5,
-        "momentum": 83.8,
-        "valuation": 56.8
+        "momentum": 86.5,
+        "valuation": 59.5
+      }
+    },
+    {
+      "code": "6857",
+      "name": "アドバンテスト",
+      "symbol": "6857.T",
+      "price": 29680.0,
+      "change_1d_pct": 6.53,
+      "ma13w": 32484.23,
+      "ma26w": 31881.54,
+      "golden_cross_active": true,
+      "return_13w_pct": -24.51,
+      "relative_topix_13w_pct": -17.43,
+      "distance_52w_high_pct": -29.08,
+      "fundamentals": {
+        "revenue_growth": 0.817,
+        "earnings_growth": 1.45,
+        "roe": 0.65352,
+        "margin": 0.49997002,
+        "pe": 37.66832,
+        "pb": 18.711823,
+        "sector": "Technology"
+      },
+      "scores": {
+        "total": 62.7,
+        "growth": 94.6,
+        "profitability": 100.0,
+        "momentum": 37.8,
+        "valuation": 5.4
+      }
+    },
+    {
+      "code": "8306",
+      "name": "三菱ＵＦＪフィナンシャル・グループ",
+      "symbol": "8306.T",
+      "price": 3354.0,
+      "change_1d_pct": 1.79,
+      "ma13w": 3455.23,
+      "ma26w": 3454.73,
+      "golden_cross_active": true,
+      "return_13w_pct": -11.6,
+      "relative_topix_13w_pct": -4.52,
+      "distance_52w_high_pct": -11.71,
+      "fundamentals": {
+        "revenue_growth": 0.21,
+        "earnings_growth": 0.114,
+        "roe": 0.09552,
+        "margin": 0.46217,
+        "pe": 13.748155,
+        "pb": 1.6560452,
+        "sector": "Financial Services"
+      },
+      "scores": {
+        "total": 62.4,
+        "growth": 32.4,
+        "profitability": 83.8,
+        "momentum": 59.5,
+        "valuation": 83.8
       }
     },
     {
       "code": "6758",
       "name": "ソニーグループ",
       "symbol": "6758.T",
-      "price": 4309.0,
-      "change_1d_pct": -0.46,
+      "price": 4339.0,
+      "change_1d_pct": 0.7,
       "ma13w": 3981.92,
       "ma26w": 3757.92,
       "golden_cross_active": true,
       "return_13w_pct": 12.88,
       "relative_topix_13w_pct": 19.97,
-      "distance_52w_high_pct": -5.98,
+      "distance_52w_high_pct": -5.32,
       "fundamentals": {
         "revenue_growth": 0.103,
         "earnings_growth": 0.273,
         "roe": 0.15049,
         "margin": 0.15024,
-        "pe": 21.04415,
-        "pb": 2.9430187,
+        "pe": 20.559109,
+        "pb": 2.9635084,
         "sector": "Technology"
       },
       "scores": {
-        "total": 59.3,
-        "growth": 45.9,
+        "total": 59.0,
+        "growth": 43.2,
         "profitability": 35.1,
         "momentum": 91.9,
-        "valuation": 45.9
+        "valuation": 48.6
       }
     },
     {
       "code": "5108",
       "name": "ブリヂストン",
       "symbol": "5108.T",
-      "price": 4354.0,
-      "change_1d_pct": 0.86,
+      "price": 4378.0,
+      "change_1d_pct": 0.55,
       "ma13w": 4005.54,
       "ma26w": 3876.62,
       "golden_cross_active": true,
       "return_13w_pct": 4.98,
       "relative_topix_13w_pct": 12.07,
-      "distance_52w_high_pct": -1.49,
+      "distance_52w_high_pct": -0.95,
       "fundamentals": {
         "revenue_growth": 0.102,
         "earnings_growth": 0.363,
         "roe": 0.121070005,
         "margin": 0.13274999,
-        "pe": 19.572058,
-        "pb": 1.461217,
+        "pe": 19.725164,
+        "pb": 1.4692715,
         "sector": "Consumer Cyclical"
       },
       "scores": {
-        "total": 58.9,
-        "growth": 54.1,
+        "total": 58.1,
+        "growth": 51.4,
         "profitability": 29.7,
-        "momentum": 86.5,
-        "valuation": 51.4
+        "momentum": 83.8,
+        "valuation": 56.8
       }
     },
     {
       "code": "6988",
       "name": "日東電工",
       "symbol": "6988.T",
-      "price": 3769.0,
-      "change_1d_pct": 0.43,
+      "price": 3825.0,
+      "change_1d_pct": 1.49,
       "ma13w": 3479.31,
       "ma26w": 3378.69,
       "golden_cross_active": true,
       "return_13w_pct": 7.63,
       "relative_topix_13w_pct": 14.71,
-      "distance_52w_high_pct": -2.46,
+      "distance_52w_high_pct": -1.01,
       "fundamentals": {
         "revenue_growth": 0.072,
         "earnings_growth": 0.16,
         "roe": 0.12824,
         "margin": 0.17514,
-        "pe": 17.992172,
-        "pb": 2.15599,
+        "pe": 18.119373,
+        "pb": 2.1880236,
         "sector": "Basic Materials"
       },
       "scores": {
-        "total": 56.3,
-        "growth": 27.0,
+        "total": 56.5,
+        "growth": 24.3,
         "profitability": 37.8,
         "momentum": 89.2,
-        "valuation": 59.5
+        "valuation": 64.9
       }
     },
     {
       "code": "9843",
       "name": "ニトリホールディングス",
       "symbol": "9843.T",
-      "price": 3716.0,
-      "change_1d_pct": 1.98,
+      "price": 3674.0,
+      "change_1d_pct": -1.13,
       "ma13w": 3293.92,
       "ma26w": 2961.35,
       "golden_cross_active": true,
       "return_13w_pct": 21.06,
       "relative_topix_13w_pct": 28.14,
-      "distance_52w_high_pct": -0.99,
+      "distance_52w_high_pct": -2.1,
       "fundamentals": {
         "revenue_growth": 0.044,
         "earnings_growth": 0.208,
         "roe": 0.09369001,
         "margin": 0.13756,
-        "pe": 22.782171,
-        "pb": 2.046695,
+        "pe": 22.524677,
+        "pb": 2.0235624,
         "sector": "Consumer Cyclical"
       },
       "scores": {
-        "total": 53.5,
-        "growth": 29.7,
+        "total": 53.6,
+        "growth": 27.0,
         "profitability": 21.6,
         "momentum": 100.0,
-        "valuation": 37.8
+        "valuation": 43.2
       }
     },
     {
       "code": "7701",
       "name": "島津製作所",
       "symbol": "7701.T",
-      "price": 4824.0,
-      "change_1d_pct": 0.23,
+      "price": 4963.0,
+      "change_1d_pct": 2.88,
       "ma13w": 4215.62,
       "ma26w": 4135.92,
       "golden_cross_active": true,
@@ -280,37 +280,37 @@
         "earnings_growth": -0.05,
         "roe": 0.119090006,
         "margin": 0.13555,
-        "pe": 21.400053,
-        "pb": 2.4030833,
+        "pe": 22.01668,
+        "pb": 2.4723265,
         "sector": "Technology"
       },
       "scores": {
-        "total": 51.9,
+        "total": 51.5,
         "growth": 13.5,
         "profitability": 32.4,
         "momentum": 94.6,
-        "valuation": 48.6
+        "valuation": 45.9
       }
     },
     {
       "code": "7203",
       "name": "トヨタ自動車",
       "symbol": "7203.T",
-      "price": 3409.0,
-      "change_1d_pct": -0.99,
+      "price": 3447.0,
+      "change_1d_pct": 1.11,
       "ma13w": 3124.19,
       "ma26w": 3021.04,
       "golden_cross_active": true,
       "return_13w_pct": 10.45,
       "relative_topix_13w_pct": 17.53,
-      "distance_52w_high_pct": -13.56,
+      "distance_52w_high_pct": -12.6,
       "fundamentals": {
         "revenue_growth": 0.086,
         "earnings_growth": -0.101,
         "roe": 0.115839995,
         "margin": 0.074640006,
-        "pe": 9.779397,
-        "pb": 1.0722358,
+        "pe": 9.986962,
+        "pb": 1.084188,
         "sector": "Consumer Cyclical"
       },
       "scores": {
@@ -325,29 +325,29 @@
       "code": "7974",
       "name": "任天堂",
       "symbol": "7974.T",
-      "price": 8664.0,
-      "change_1d_pct": -0.63,
+      "price": 8544.0,
+      "change_1d_pct": -1.39,
       "ma13w": 8422.31,
       "ma26w": 8018.92,
       "golden_cross_active": true,
       "return_13w_pct": 1.42,
       "relative_topix_13w_pct": 8.5,
-      "distance_52w_high_pct": -34.86,
+      "distance_52w_high_pct": -35.76,
       "fundamentals": {
         "revenue_growth": -0.15,
         "earnings_growth": -0.279,
         "roe": 0.15377,
         "margin": 0.19795,
-        "pe": 23.194304,
-        "pb": 3.349379,
+        "pe": 22.19336,
+        "pb": 3.3029888,
         "sector": "Communication Services"
       },
       "scores": {
-        "total": 42.3,
+        "total": 40.8,
         "growth": 2.7,
         "profitability": 48.6,
-        "momentum": 70.3,
-        "valuation": 32.4
+        "momentum": 64.9,
+        "valuation": 35.1
       }
     }
   ],
@@ -356,240 +356,240 @@
       "code": "6098",
       "name": "リクルートホールディングス",
       "symbol": "6098.T",
-      "price": 17860.0,
-      "change_1d_pct": 3.63,
+      "price": 17280.0,
+      "change_1d_pct": -3.25,
       "ma13w": 17279.62,
       "ma26w": 15108.85,
       "golden_cross_active": true,
       "return_13w_pct": -6.11,
       "relative_topix_13w_pct": 0.98,
-      "distance_52w_high_pct": -6.98,
+      "distance_52w_high_pct": -10.0,
       "fundamentals": {
         "revenue_growth": 0.197,
         "earnings_growth": 0.678,
         "roe": 0.39708,
         "margin": 0.21504,
-        "pe": 38.085896,
-        "pb": 13.537584,
+        "pe": 36.849064,
+        "pb": 13.097954,
         "sector": "Communication Services"
       },
       "scores": {
-        "total": 66.6,
+        "total": 67.0,
         "growth": 67.6,
         "profitability": 86.5,
         "momentum": 75.7,
-        "valuation": 10.8
-      }
-    },
-    {
-      "code": "8306",
-      "name": "三菱ＵＦＪフィナンシャル・グループ",
-      "symbol": "8306.T",
-      "price": 3295.0,
-      "change_1d_pct": 0.64,
-      "ma13w": 3455.23,
-      "ma26w": 3454.73,
-      "golden_cross_active": true,
-      "return_13w_pct": -11.6,
-      "relative_topix_13w_pct": -4.52,
-      "distance_52w_high_pct": -13.27,
-      "fundamentals": {
-        "revenue_growth": 0.21,
-        "earnings_growth": 0.114,
-        "roe": 0.09552,
-        "margin": 0.46217,
-        "pe": 13.506312,
-        "pb": 1.6269138,
-        "sector": "Financial Services"
-      },
-      "scores": {
-        "total": 63.7,
-        "growth": 35.1,
-        "profitability": 83.8,
-        "momentum": 62.2,
-        "valuation": 81.1
-      }
-    },
-    {
-      "code": "6857",
-      "name": "アドバンテスト",
-      "symbol": "6857.T",
-      "price": 27860.0,
-      "change_1d_pct": -0.71,
-      "ma13w": 32484.23,
-      "ma26w": 31881.54,
-      "golden_cross_active": true,
-      "return_13w_pct": -24.51,
-      "relative_topix_13w_pct": -17.43,
-      "distance_52w_high_pct": -33.43,
-      "fundamentals": {
-        "revenue_growth": 0.817,
-        "earnings_growth": 1.45,
-        "roe": 0.65352,
-        "margin": 0.49997002,
-        "pe": 35.35847,
-        "pb": 17.5644,
-        "sector": "Technology"
-      },
-      "scores": {
-        "total": 63.1,
-        "growth": 94.6,
-        "profitability": 100.0,
-        "momentum": 37.8,
-        "valuation": 8.1
+        "valuation": 13.5
       }
     },
     {
       "code": "8058",
       "name": "三菱商事",
       "symbol": "8058.T",
-      "price": 5288.0,
-      "change_1d_pct": -0.97,
+      "price": 5422.0,
+      "change_1d_pct": 2.53,
       "ma13w": 4892.85,
       "ma26w": 4781.38,
       "golden_cross_active": true,
       "return_13w_pct": 9.11,
       "relative_topix_13w_pct": 16.2,
-      "distance_52w_high_pct": -10.1,
+      "distance_52w_high_pct": -7.82,
       "fundamentals": {
         "revenue_growth": 0.183,
         "earnings_growth": 1.187,
         "roe": 0.11677,
         "margin": 0.030769998,
-        "pe": 18.281763,
-        "pb": 1.9775972,
+        "pe": 18.915054,
+        "pb": 2.0277104,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 62.9,
+        "total": 64.2,
         "growth": 86.5,
         "profitability": 13.5,
-        "momentum": 83.8,
-        "valuation": 56.8
+        "momentum": 86.5,
+        "valuation": 59.5
+      }
+    },
+    {
+      "code": "6857",
+      "name": "アドバンテスト",
+      "symbol": "6857.T",
+      "price": 29680.0,
+      "change_1d_pct": 6.53,
+      "ma13w": 32484.23,
+      "ma26w": 31881.54,
+      "golden_cross_active": true,
+      "return_13w_pct": -24.51,
+      "relative_topix_13w_pct": -17.43,
+      "distance_52w_high_pct": -29.08,
+      "fundamentals": {
+        "revenue_growth": 0.817,
+        "earnings_growth": 1.45,
+        "roe": 0.65352,
+        "margin": 0.49997002,
+        "pe": 37.66832,
+        "pb": 18.711823,
+        "sector": "Technology"
+      },
+      "scores": {
+        "total": 62.7,
+        "growth": 94.6,
+        "profitability": 100.0,
+        "momentum": 37.8,
+        "valuation": 5.4
+      }
+    },
+    {
+      "code": "8306",
+      "name": "三菱ＵＦＪフィナンシャル・グループ",
+      "symbol": "8306.T",
+      "price": 3354.0,
+      "change_1d_pct": 1.79,
+      "ma13w": 3455.23,
+      "ma26w": 3454.73,
+      "golden_cross_active": true,
+      "return_13w_pct": -11.6,
+      "relative_topix_13w_pct": -4.52,
+      "distance_52w_high_pct": -11.71,
+      "fundamentals": {
+        "revenue_growth": 0.21,
+        "earnings_growth": 0.114,
+        "roe": 0.09552,
+        "margin": 0.46217,
+        "pe": 13.748155,
+        "pb": 1.6560452,
+        "sector": "Financial Services"
+      },
+      "scores": {
+        "total": 62.4,
+        "growth": 32.4,
+        "profitability": 83.8,
+        "momentum": 59.5,
+        "valuation": 83.8
       }
     },
     {
       "code": "6758",
       "name": "ソニーグループ",
       "symbol": "6758.T",
-      "price": 4309.0,
-      "change_1d_pct": -0.46,
+      "price": 4339.0,
+      "change_1d_pct": 0.7,
       "ma13w": 3981.92,
       "ma26w": 3757.92,
       "golden_cross_active": true,
       "return_13w_pct": 12.88,
       "relative_topix_13w_pct": 19.97,
-      "distance_52w_high_pct": -5.98,
+      "distance_52w_high_pct": -5.32,
       "fundamentals": {
         "revenue_growth": 0.103,
         "earnings_growth": 0.273,
         "roe": 0.15049,
         "margin": 0.15024,
-        "pe": 21.04415,
-        "pb": 2.9430187,
+        "pe": 20.559109,
+        "pb": 2.9635084,
         "sector": "Technology"
       },
       "scores": {
-        "total": 59.3,
-        "growth": 45.9,
+        "total": 59.0,
+        "growth": 43.2,
         "profitability": 35.1,
         "momentum": 91.9,
-        "valuation": 45.9
+        "valuation": 48.6
       }
     },
     {
       "code": "5108",
       "name": "ブリヂストン",
       "symbol": "5108.T",
-      "price": 4354.0,
-      "change_1d_pct": 0.86,
+      "price": 4378.0,
+      "change_1d_pct": 0.55,
       "ma13w": 4005.54,
       "ma26w": 3876.62,
       "golden_cross_active": true,
       "return_13w_pct": 4.98,
       "relative_topix_13w_pct": 12.07,
-      "distance_52w_high_pct": -1.49,
+      "distance_52w_high_pct": -0.95,
       "fundamentals": {
         "revenue_growth": 0.102,
         "earnings_growth": 0.363,
         "roe": 0.121070005,
         "margin": 0.13274999,
-        "pe": 19.572058,
-        "pb": 1.461217,
+        "pe": 19.725164,
+        "pb": 1.4692715,
         "sector": "Consumer Cyclical"
       },
       "scores": {
-        "total": 58.9,
-        "growth": 54.1,
+        "total": 58.1,
+        "growth": 51.4,
         "profitability": 29.7,
-        "momentum": 86.5,
-        "valuation": 51.4
+        "momentum": 83.8,
+        "valuation": 56.8
       }
     },
     {
       "code": "6988",
       "name": "日東電工",
       "symbol": "6988.T",
-      "price": 3769.0,
-      "change_1d_pct": 0.43,
+      "price": 3825.0,
+      "change_1d_pct": 1.49,
       "ma13w": 3479.31,
       "ma26w": 3378.69,
       "golden_cross_active": true,
       "return_13w_pct": 7.63,
       "relative_topix_13w_pct": 14.71,
-      "distance_52w_high_pct": -2.46,
+      "distance_52w_high_pct": -1.01,
       "fundamentals": {
         "revenue_growth": 0.072,
         "earnings_growth": 0.16,
         "roe": 0.12824,
         "margin": 0.17514,
-        "pe": 17.992172,
-        "pb": 2.15599,
+        "pe": 18.119373,
+        "pb": 2.1880236,
         "sector": "Basic Materials"
       },
       "scores": {
-        "total": 56.3,
-        "growth": 27.0,
+        "total": 56.5,
+        "growth": 24.3,
         "profitability": 37.8,
         "momentum": 89.2,
-        "valuation": 59.5
+        "valuation": 64.9
       }
     },
     {
       "code": "9843",
       "name": "ニトリホールディングス",
       "symbol": "9843.T",
-      "price": 3716.0,
-      "change_1d_pct": 1.98,
+      "price": 3674.0,
+      "change_1d_pct": -1.13,
       "ma13w": 3293.92,
       "ma26w": 2961.35,
       "golden_cross_active": true,
       "return_13w_pct": 21.06,
       "relative_topix_13w_pct": 28.14,
-      "distance_52w_high_pct": -0.99,
+      "distance_52w_high_pct": -2.1,
       "fundamentals": {
         "revenue_growth": 0.044,
         "earnings_growth": 0.208,
         "roe": 0.09369001,
         "margin": 0.13756,
-        "pe": 22.782171,
-        "pb": 2.046695,
+        "pe": 22.524677,
+        "pb": 2.0235624,
         "sector": "Consumer Cyclical"
       },
       "scores": {
-        "total": 53.5,
-        "growth": 29.7,
+        "total": 53.6,
+        "growth": 27.0,
         "profitability": 21.6,
         "momentum": 100.0,
-        "valuation": 37.8
+        "valuation": 43.2
       }
     },
     {
       "code": "7701",
       "name": "島津製作所",
       "symbol": "7701.T",
-      "price": 4824.0,
-      "change_1d_pct": 0.23,
+      "price": 4963.0,
+      "change_1d_pct": 2.88,
       "ma13w": 4215.62,
       "ma26w": 4135.92,
       "golden_cross_active": true,
@@ -601,37 +601,37 @@
         "earnings_growth": -0.05,
         "roe": 0.119090006,
         "margin": 0.13555,
-        "pe": 21.400053,
-        "pb": 2.4030833,
+        "pe": 22.01668,
+        "pb": 2.4723265,
         "sector": "Technology"
       },
       "scores": {
-        "total": 51.9,
+        "total": 51.5,
         "growth": 13.5,
         "profitability": 32.4,
         "momentum": 94.6,
-        "valuation": 48.6
+        "valuation": 45.9
       }
     },
     {
       "code": "7203",
       "name": "トヨタ自動車",
       "symbol": "7203.T",
-      "price": 3409.0,
-      "change_1d_pct": -0.99,
+      "price": 3447.0,
+      "change_1d_pct": 1.11,
       "ma13w": 3124.19,
       "ma26w": 3021.04,
       "golden_cross_active": true,
       "return_13w_pct": 10.45,
       "relative_topix_13w_pct": 17.53,
-      "distance_52w_high_pct": -13.56,
+      "distance_52w_high_pct": -12.6,
       "fundamentals": {
         "revenue_growth": 0.086,
         "earnings_growth": -0.101,
         "roe": 0.115839995,
         "margin": 0.074640006,
-        "pe": 9.779397,
-        "pb": 1.0722358,
+        "pe": 9.986962,
+        "pb": 1.084188,
         "sector": "Consumer Cyclical"
       },
       "scores": {
@@ -646,57 +646,57 @@
       "code": "7974",
       "name": "任天堂",
       "symbol": "7974.T",
-      "price": 8664.0,
-      "change_1d_pct": -0.63,
+      "price": 8544.0,
+      "change_1d_pct": -1.39,
       "ma13w": 8422.31,
       "ma26w": 8018.92,
       "golden_cross_active": true,
       "return_13w_pct": 1.42,
       "relative_topix_13w_pct": 8.5,
-      "distance_52w_high_pct": -34.86,
+      "distance_52w_high_pct": -35.76,
       "fundamentals": {
         "revenue_growth": -0.15,
         "earnings_growth": -0.279,
         "roe": 0.15377,
         "margin": 0.19795,
-        "pe": 23.194304,
-        "pb": 3.349379,
+        "pe": 22.19336,
+        "pb": 3.3029888,
         "sector": "Communication Services"
       },
       "scores": {
-        "total": 42.3,
+        "total": 40.8,
         "growth": 2.7,
         "profitability": 48.6,
-        "momentum": 70.3,
-        "valuation": 32.4
+        "momentum": 64.9,
+        "valuation": 35.1
       }
     },
     {
       "code": "6855",
       "name": "日本電子材料",
       "symbol": "6855.T",
-      "price": 6760.0,
-      "change_1d_pct": -1.02,
+      "price": 7190.0,
+      "change_1d_pct": 6.36,
       "ma13w": 6647.69,
       "ma26w": 6841.92,
       "golden_cross_active": false,
       "return_13w_pct": -3.4,
       "relative_topix_13w_pct": 3.69,
-      "distance_52w_high_pct": -32.33,
+      "distance_52w_high_pct": -28.03,
       "fundamentals": {
         "revenue_growth": 0.576,
         "earnings_growth": 1.492,
         "roe": 0.20548001,
         "margin": 0.28488,
-        "pe": 11.238009,
-        "pb": 2.034642,
+        "pe": 12.076524,
+        "pb": 2.1640644,
         "sector": "Technology"
       },
       "scores": {
-        "total": 76.8,
+        "total": 77.7,
         "growth": 91.9,
         "profitability": 78.4,
-        "momentum": 59.5,
+        "momentum": 62.2,
         "valuation": 89.2
       }
     },
@@ -704,79 +704,79 @@
       "code": "6871",
       "name": "日本マイクロニクス",
       "symbol": "6871.T",
-      "price": 10560.0,
-      "change_1d_pct": -0.09,
+      "price": 11290.0,
+      "change_1d_pct": 6.91,
       "ma13w": 12171.38,
       "ma26w": 13508.77,
       "golden_cross_active": false,
       "return_13w_pct": -25.81,
       "relative_topix_13w_pct": -18.73,
-      "distance_52w_high_pct": -40.17,
+      "distance_52w_high_pct": -36.03,
       "fundamentals": {
         "revenue_growth": 0.894,
         "earnings_growth": 2.482,
         "roe": 0.31354,
         "margin": 0.31689,
-        "pe": 16.717855,
-        "pb": 4.1349874,
+        "pe": 17.65359,
+        "pb": 4.4208336,
         "sector": "Technology"
       },
       "scores": {
-        "total": 68.4,
+        "total": 68.0,
         "growth": 100.0,
         "profitability": 91.9,
         "momentum": 35.1,
-        "valuation": 54.1
+        "valuation": 51.4
       }
     },
     {
       "code": "9983",
       "name": "ファーストリテイリング",
       "symbol": "9983.T",
-      "price": 85500.0,
-      "change_1d_pct": 1.02,
+      "price": 79000.0,
+      "change_1d_pct": -7.6,
       "ma13w": 74603.85,
       "ma26w": 76819.62,
       "golden_cross_active": false,
       "return_13w_pct": 19.74,
       "relative_topix_13w_pct": 26.83,
-      "distance_52w_high_pct": -2.73,
+      "distance_52w_high_pct": -10.13,
       "fundamentals": {
         "revenue_growth": 0.146,
         "earnings_growth": 0.24,
         "roe": 0.22297001,
         "margin": 0.18396999,
-        "pe": 48.421898,
-        "pb": 9.21906,
+        "pe": 44.740704,
+        "pb": 8.518195,
         "sector": "Consumer Cyclical"
       },
       "scores": {
-        "total": 63.2,
-        "growth": 48.6,
+        "total": 63.0,
+        "growth": 45.9,
         "profitability": 64.9,
         "momentum": 97.3,
-        "valuation": 5.4
+        "valuation": 8.1
       }
     },
     {
       "code": "3110",
       "name": "日東紡績",
       "symbol": "3110.T",
-      "price": 2568.0,
-      "change_1d_pct": -0.81,
+      "price": 2747.0,
+      "change_1d_pct": 6.97,
       "ma13w": 2838.12,
       "ma26w": 3101.44,
       "golden_cross_active": false,
       "return_13w_pct": -22.75,
       "relative_topix_13w_pct": -15.66,
-      "distance_52w_high_pct": -59.81,
+      "distance_52w_high_pct": -57.01,
       "fundamentals": {
         "revenue_growth": 0.182,
         "earnings_growth": 0.838,
         "roe": 0.2899,
         "margin": 0.21322,
-        "pe": 9.358941,
-        "pb": 2.5311017,
+        "pe": 10.516845,
+        "pb": 2.7075295,
         "sector": "Consumer Cyclical"
       },
       "scores": {
@@ -788,111 +788,111 @@
       }
     },
     {
+      "code": "4369",
+      "name": "トリケミカル研究所",
+      "symbol": "4369.T",
+      "price": 2709.0,
+      "change_1d_pct": 6.7,
+      "ma13w": 2944.54,
+      "ma26w": 3183.42,
+      "golden_cross_active": false,
+      "return_13w_pct": -12.31,
+      "relative_topix_13w_pct": -5.23,
+      "distance_52w_high_pct": -35.19,
+      "fundamentals": {
+        "revenue_growth": 0.342,
+        "earnings_growth": 0.176,
+        "roe": 0.16933,
+        "margin": 0.24141,
+        "pe": 16.156736,
+        "pb": 2.1866684,
+        "sector": "Basic Materials"
+      },
+      "scores": {
+        "total": 60.0,
+        "growth": 54.1,
+        "profitability": 70.3,
+        "momentum": 51.4,
+        "valuation": 73.0
+      }
+    },
+    {
       "code": "6273",
       "name": "ＳＭＣ",
       "symbol": "6273.T",
-      "price": 62020.0,
-      "change_1d_pct": 1.91,
+      "price": 63650.0,
+      "change_1d_pct": 2.63,
       "ma13w": 64820.0,
       "ma26w": 68152.31,
       "golden_cross_active": false,
       "return_13w_pct": -15.78,
       "relative_topix_13w_pct": -8.7,
-      "distance_52w_high_pct": -26.66,
+      "distance_52w_high_pct": -24.73,
       "fundamentals": {
         "revenue_growth": 0.413,
         "earnings_growth": 0.392,
         "roe": 0.105270006,
         "margin": 0.25878,
-        "pe": 17.968739,
-        "pb": 1.7971957,
+        "pe": 18.566162,
+        "pb": 1.8444293,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 57.7,
+        "total": 57.3,
         "growth": 64.9,
         "profitability": 51.4,
         "momentum": 54.1,
-        "valuation": 64.9
+        "valuation": 62.2
       }
     },
     {
       "code": "6728",
       "name": "アルバック",
       "symbol": "6728.T",
-      "price": 6736.0,
-      "change_1d_pct": 0.96,
+      "price": 7030.0,
+      "change_1d_pct": 4.36,
       "ma13w": 7307.08,
       "ma26w": 8242.46,
       "golden_cross_active": false,
       "return_13w_pct": -13.75,
       "relative_topix_13w_pct": -6.67,
-      "distance_52w_high_pct": -40.49,
+      "distance_52w_high_pct": -37.9,
       "fundamentals": {
         "revenue_growth": 0.39,
         "earnings_growth": 2.422,
         "roe": 0.09661999,
         "margin": 0.081140004,
-        "pe": 15.65747,
-        "pb": 1.381666,
+        "pe": 16.390003,
+        "pb": 1.4419702,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 56.3,
+        "total": 56.7,
         "growth": 97.3,
         "profitability": 16.2,
         "momentum": 48.6,
-        "valuation": 73.0
-      }
-    },
-    {
-      "code": "4186",
-      "name": "東京応化工業",
-      "symbol": "4186.T",
-      "price": 7584.0,
-      "change_1d_pct": 1.38,
-      "ma13w": 7862.38,
-      "ma26w": 8860.23,
-      "golden_cross_active": false,
-      "return_13w_pct": -19.08,
-      "relative_topix_13w_pct": -12.0,
-      "distance_52w_high_pct": -34.73,
-      "fundamentals": {
-        "revenue_growth": 0.273,
-        "earnings_growth": 0.388,
-        "roe": 0.20321,
-        "margin": 0.2184,
-        "pe": 20.856365,
-        "pb": 3.5622845,
-        "sector": "Technology"
-      },
-      "scores": {
-        "total": 55.0,
-        "growth": 56.8,
-        "profitability": 73.0,
-        "momentum": 45.9,
-        "valuation": 43.2
+        "valuation": 75.7
       }
     },
     {
       "code": "8035",
       "name": "東京エレクトロン",
       "symbol": "8035.T",
-      "price": 8777.0,
-      "change_1d_pct": 2.0,
+      "price": 9170.0,
+      "change_1d_pct": 4.48,
       "ma13w": 10098.62,
       "ma26w": 11428.38,
       "golden_cross_active": false,
       "return_13w_pct": -26.36,
       "relative_topix_13w_pct": -19.28,
-      "distance_52w_high_pct": -44.31,
+      "distance_52w_high_pct": -41.81,
       "fundamentals": {
         "revenue_growth": 0.484,
         "earnings_growth": 0.739,
         "roe": 0.33804,
         "margin": 0.28266,
-        "pe": 49.937416,
-        "pb": 9.052485,
+        "pe": 51.4677,
+        "pb": 9.457821,
         "sector": "Technology"
       },
       "scores": {
@@ -907,137 +907,137 @@
       "code": "8316",
       "name": "三井住友フィナンシャルグループ",
       "symbol": "8316.T",
-      "price": 3167.0,
-      "change_1d_pct": 0.38,
+      "price": 3205.0,
+      "change_1d_pct": 1.2,
       "ma13w": 3256.73,
       "ma26w": 3300.48,
       "golden_cross_active": false,
       "return_13w_pct": -10.34,
       "relative_topix_13w_pct": -3.25,
-      "distance_52w_high_pct": -12.2,
+      "distance_52w_high_pct": -11.14,
       "fundamentals": {
         "revenue_growth": 0.075,
         "earnings_growth": -0.085,
         "roe": 0.081099994,
         "margin": 0.32127,
-        "pe": 14.39153,
-        "pb": 1.5160073,
+        "pe": 14.56421,
+        "pb": 1.5341974,
         "sector": "Financial Services"
       },
       "scores": {
-        "total": 53.7,
+        "total": 55.0,
         "growth": 10.8,
         "profitability": 62.2,
-        "momentum": 67.6,
-        "valuation": 78.4
+        "momentum": 70.3,
+        "valuation": 81.1
+      }
+    },
+    {
+      "code": "4186",
+      "name": "東京応化工業",
+      "symbol": "4186.T",
+      "price": 7837.0,
+      "change_1d_pct": 3.34,
+      "ma13w": 7862.38,
+      "ma26w": 8860.23,
+      "golden_cross_active": false,
+      "return_13w_pct": -19.08,
+      "relative_topix_13w_pct": -12.0,
+      "distance_52w_high_pct": -32.56,
+      "fundamentals": {
+        "revenue_growth": 0.273,
+        "earnings_growth": 0.388,
+        "roe": 0.20321,
+        "margin": 0.2184,
+        "pe": 21.552126,
+        "pb": 3.681121,
+        "sector": "Technology"
+      },
+      "scores": {
+        "total": 54.6,
+        "growth": 56.8,
+        "profitability": 73.0,
+        "momentum": 45.9,
+        "valuation": 40.5
       }
     },
     {
       "code": "4063",
       "name": "信越化学工業",
       "symbol": "4063.T",
-      "price": 6068.0,
-      "change_1d_pct": 0.0,
+      "price": 6186.0,
+      "change_1d_pct": 1.94,
       "ma13w": 5771.92,
       "ma26w": 6238.27,
       "golden_cross_active": false,
       "return_13w_pct": -5.69,
       "relative_topix_13w_pct": 1.39,
-      "distance_52w_high_pct": -22.26,
+      "distance_52w_high_pct": -20.75,
       "fundamentals": {
         "revenue_growth": 0.156,
         "earnings_growth": 0.217,
         "roe": 0.11748999,
         "margin": 0.25356,
-        "pe": 22.35979,
-        "pb": 2.4416144,
-        "sector": "Basic Materials"
-      },
-      "scores": {
-        "total": 53.1,
-        "growth": 43.2,
-        "profitability": 54.1,
-        "momentum": 64.9,
-        "valuation": 40.5
-      }
-    },
-    {
-      "code": "4369",
-      "name": "トリケミカル研究所",
-      "symbol": "4369.T",
-      "price": 2539.0,
-      "change_1d_pct": -2.72,
-      "ma13w": 2944.54,
-      "ma26w": 3183.42,
-      "golden_cross_active": false,
-      "return_13w_pct": -12.31,
-      "relative_topix_13w_pct": -5.23,
-      "distance_52w_high_pct": -39.26,
-      "fundamentals": {
-        "revenue_growth": 0.243,
-        "earnings_growth": -0.032,
-        "roe": 0.17087999,
-        "margin": 0.25037,
-        "pe": 14.730796,
-        "pb": 2.2825406,
+        "pe": 22.794605,
+        "pb": 2.4890947,
         "sector": "Basic Materials"
       },
       "scores": {
         "total": 53.0,
-        "growth": 24.3,
-        "profitability": 70.3,
-        "momentum": 51.4,
-        "valuation": 75.7
+        "growth": 40.5,
+        "profitability": 54.1,
+        "momentum": 67.6,
+        "valuation": 37.8
       }
     },
     {
       "code": "6146",
       "name": "ディスコ",
       "symbol": "6146.T",
-      "price": 46360.0,
-      "change_1d_pct": 3.27,
+      "price": 48900.0,
+      "change_1d_pct": 5.48,
       "ma13w": 50882.31,
       "ma26w": 59818.46,
       "golden_cross_active": false,
       "return_13w_pct": -25.14,
       "relative_topix_13w_pct": -18.05,
-      "distance_52w_high_pct": -47.6,
+      "distance_52w_high_pct": -44.73,
       "fundamentals": {
         "revenue_growth": 0.364,
         "earnings_growth": 0.44,
         "roe": 0.27926,
         "margin": 0.44409,
-        "pe": 31.65218,
-        "pb": 8.002947,
+        "pe": 33.25309,
+        "pb": 8.441417,
         "sector": "Technology"
       },
       "scores": {
-        "total": 52.4,
+        "total": 52.8,
         "growth": 62.2,
         "profitability": 94.6,
         "momentum": 29.7,
-        "valuation": 18.9
+        "valuation": 21.6
       }
     },
     {
       "code": "7735",
       "name": "ＳＣＲＥＥＮホールディングス",
       "symbol": "7735.T",
-      "price": 7996.0,
-      "change_1d_pct": 0.55,
+      "price": 8399.0,
+      "change_1d_pct": 5.04,
       "ma13w": 11677.69,
       "ma26w": 13375.38,
       "golden_cross_active": false,
       "return_13w_pct": -43.71,
       "relative_topix_13w_pct": -36.63,
-      "distance_52w_high_pct": -58.97,
+      "distance_52w_high_pct": -56.91,
       "fundamentals": {
         "revenue_growth": 0.348,
         "earnings_growth": 0.789,
         "roe": 0.20552999,
         "margin": 0.20408002,
-        "pe": 15.460769,
-        "pb": 2.9001477,
+        "pe": 16.239994,
+        "pb": 3.0463157,
         "sector": "Technology"
       },
       "scores": {
@@ -1052,21 +1052,21 @@
       "code": "7729",
       "name": "東京精密",
       "symbol": "7729.T",
-      "price": 12580.0,
-      "change_1d_pct": 1.86,
+      "price": 13470.0,
+      "change_1d_pct": 7.07,
       "ma13w": 15766.54,
       "ma26w": 17028.27,
       "golden_cross_active": false,
       "return_13w_pct": -33.71,
       "relative_topix_13w_pct": -26.62,
-      "distance_52w_high_pct": -39.87,
+      "distance_52w_high_pct": -35.61,
       "fundamentals": {
         "revenue_growth": 0.205,
         "earnings_growth": 0.694,
         "roe": 0.16048999,
         "margin": 0.21609,
-        "pe": 16.720053,
-        "pb": 2.5277681,
+        "pe": 17.575678,
+        "pb": 2.7066007,
         "sector": "Technology"
       },
       "scores": {
@@ -1078,53 +1078,24 @@
       }
     },
     {
-      "code": "6323",
-      "name": "ローツェ",
-      "symbol": "6323.T",
-      "price": 3048.0,
-      "change_1d_pct": 1.16,
-      "ma13w": 3647.19,
-      "ma26w": 3995.63,
-      "golden_cross_active": false,
-      "return_13w_pct": -29.18,
-      "relative_topix_13w_pct": -22.1,
-      "distance_52w_high_pct": -40.63,
-      "fundamentals": {
-        "revenue_growth": 0.307,
-        "earnings_growth": 0.365,
-        "roe": 0.16409999,
-        "margin": 0.26613,
-        "pe": 22.002455,
-        "pb": 3.606136,
-        "sector": "Technology"
-      },
-      "scores": {
-        "total": 48.5,
-        "growth": 59.5,
-        "profitability": 75.7,
-        "momentum": 27.0,
-        "valuation": 35.1
-      }
-    },
-    {
       "code": "8750",
       "name": "第一ライフグループ",
       "symbol": "8750.T",
-      "price": 1832.5,
-      "change_1d_pct": -1.61,
+      "price": 1855.5,
+      "change_1d_pct": 1.26,
       "ma13w": 1817.19,
       "ma26w": 1821.73,
       "golden_cross_active": false,
       "return_13w_pct": -1.37,
       "relative_topix_13w_pct": 5.71,
-      "distance_52w_high_pct": -6.46,
+      "distance_52w_high_pct": -5.28,
       "fundamentals": {
         "revenue_growth": 0.027,
         "earnings_growth": -0.247,
         "roe": 0.12314,
         "margin": 0.13,
-        "pe": 12.820065,
-        "pb": 1.4890202,
+        "pe": 13.1251335,
+        "pb": 1.5077091,
         "sector": "Financial Services"
       },
       "scores": {
@@ -1136,24 +1107,53 @@
       }
     },
     {
+      "code": "6323",
+      "name": "ローツェ",
+      "symbol": "6323.T",
+      "price": 3235.0,
+      "change_1d_pct": 6.14,
+      "ma13w": 3647.19,
+      "ma26w": 3995.63,
+      "golden_cross_active": false,
+      "return_13w_pct": -29.18,
+      "relative_topix_13w_pct": -22.1,
+      "distance_52w_high_pct": -36.99,
+      "fundamentals": {
+        "revenue_growth": 0.307,
+        "earnings_growth": 0.365,
+        "roe": 0.16409999,
+        "margin": 0.26613,
+        "pe": 23.352343,
+        "pb": 3.8273787,
+        "sector": "Technology"
+      },
+      "scores": {
+        "total": 48.1,
+        "growth": 59.5,
+        "profitability": 75.7,
+        "momentum": 27.0,
+        "valuation": 32.4
+      }
+    },
+    {
       "code": "2802",
       "name": "味の素",
       "symbol": "2802.T",
-      "price": 4385.0,
-      "change_1d_pct": 0.11,
+      "price": 4470.0,
+      "change_1d_pct": 1.94,
       "ma13w": 4815.85,
       "ma26w": 5113.81,
       "golden_cross_active": false,
       "return_13w_pct": -23.82,
       "relative_topix_13w_pct": -16.73,
-      "distance_52w_high_pct": -28.99,
+      "distance_52w_high_pct": -27.61,
       "fundamentals": {
         "revenue_growth": 0.118,
         "earnings_growth": 0.985,
         "roe": 0.20579,
         "margin": 0.1079,
-        "pe": 26.166607,
-        "pb": 5.45139,
+        "pe": 27.431728,
+        "pb": 5.557061,
         "sector": "Consumer Defensive"
       },
       "scores": {
@@ -1168,21 +1168,21 @@
       "code": "6920",
       "name": "レーザーテック",
       "symbol": "6920.T",
-      "price": 36450.0,
-      "change_1d_pct": 5.38,
+      "price": 39090.0,
+      "change_1d_pct": 7.24,
       "ma13w": 37800.0,
       "ma26w": 40143.08,
       "golden_cross_active": false,
       "return_13w_pct": -3.0,
       "relative_topix_13w_pct": 4.08,
-      "distance_52w_high_pct": -36.6,
+      "distance_52w_high_pct": -32.01,
       "fundamentals": {
         "revenue_growth": -0.255,
         "earnings_growth": -0.434,
         "roe": 0.31055,
         "margin": 0.4352,
-        "pe": 47.65391,
-        "pb": 13.65212,
+        "pe": 50.72276,
+        "pb": 14.640915,
         "sector": "Technology"
       },
       "scores": {
@@ -1197,21 +1197,21 @@
       "code": "6315",
       "name": "ＴＯＷＡ",
       "symbol": "6315.T",
-      "price": 2461.0,
-      "change_1d_pct": 1.48,
+      "price": 2618.0,
+      "change_1d_pct": 6.38,
       "ma13w": 2199.77,
       "ma26w": 2525.77,
       "golden_cross_active": false,
       "return_13w_pct": 0.47,
       "relative_topix_13w_pct": 7.56,
-      "distance_52w_high_pct": -30.48,
+      "distance_52w_high_pct": -26.05,
       "fundamentals": {
         "revenue_growth": 0.141,
         "earnings_growth": -0.086,
         "roe": 0.09353,
         "margin": 0.15644,
-        "pe": 28.19661,
-        "pb": 2.405143,
+        "pe": 29.872204,
+        "pb": 2.5585794,
         "sector": "Technology"
       },
       "scores": {
@@ -1226,21 +1226,21 @@
       "code": "6525",
       "name": "ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
       "symbol": "6525.T",
-      "price": 5274.0,
-      "change_1d_pct": -0.7,
+      "price": 5764.0,
+      "change_1d_pct": 9.29,
       "ma13w": 7502.85,
       "ma26w": 8336.92,
       "golden_cross_active": false,
       "return_13w_pct": -42.08,
       "relative_topix_13w_pct": -35.0,
-      "distance_52w_high_pct": -56.05,
+      "distance_52w_high_pct": -51.97,
       "fundamentals": {
         "revenue_growth": 0.355,
         "earnings_growth": 0.635,
         "roe": 0.18157,
         "margin": 0.19802,
-        "pe": 30.071844,
-        "pb": 5.1902447,
+        "pe": 33.362274,
+        "pb": 5.6724634,
         "sector": "Technology"
       },
       "scores": {
@@ -1255,115 +1255,115 @@
       "code": "4062",
       "name": "イビデン",
       "symbol": "4062.T",
-      "price": 6087.0,
-      "change_1d_pct": 3.03,
+      "price": 6537.0,
+      "change_1d_pct": 7.39,
       "ma13w": 8749.5,
       "ma26w": 9356.19,
       "golden_cross_active": false,
       "return_13w_pct": -49.2,
       "relative_topix_13w_pct": -42.12,
-      "distance_52w_high_pct": -53.93,
+      "distance_52w_high_pct": -50.52,
       "fundamentals": {
         "revenue_growth": 0.421,
         "earnings_growth": 1.218,
         "roe": 0.14125,
         "margin": 0.17789,
-        "pe": 44.949047,
-        "pb": 5.7055874,
+        "pe": 44.40897,
+        "pb": 6.12739,
         "sector": "Technology"
       },
       "scores": {
-        "total": 35.1,
+        "total": 34.7,
         "growth": 89.2,
         "profitability": 43.2,
         "momentum": 0.0,
-        "valuation": 13.5
+        "valuation": 10.8
       }
     },
     {
       "code": "6526",
       "name": "ソシオネクスト",
       "symbol": "6526.T",
-      "price": 1681.0,
-      "change_1d_pct": 0.96,
+      "price": 1829.5,
+      "change_1d_pct": 8.83,
       "ma13w": 1887.54,
       "ma26w": 2118.17,
       "golden_cross_active": false,
       "return_13w_pct": -16.12,
       "relative_topix_13w_pct": -9.04,
-      "distance_52w_high_pct": -44.34,
+      "distance_52w_high_pct": -39.42,
       "fundamentals": {
         "revenue_growth": 0.147,
         "earnings_growth": 0.313,
         "roe": 0.06301,
         "margin": 0.048130002,
-        "pe": 36.58324,
-        "pb": 2.2624953,
+        "pe": 39.37796,
+        "pb": 2.4623647,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 33.2,
-        "growth": 51.4,
+        "total": 32.1,
+        "growth": 48.6,
         "profitability": 8.1,
         "momentum": 43.2,
-        "valuation": 21.6
+        "valuation": 18.9
       }
     },
     {
       "code": "6590",
       "name": "芝浦メカトロニクス",
       "symbol": "6590.T",
-      "price": 2620.0,
-      "change_1d_pct": 1.95,
+      "price": 2790.0,
+      "change_1d_pct": 6.49,
       "ma13w": 3374.54,
       "ma26w": 4066.5,
       "golden_cross_active": false,
       "return_13w_pct": -39.01,
       "relative_topix_13w_pct": -31.93,
-      "distance_52w_high_pct": -56.33,
+      "distance_52w_high_pct": -53.5,
       "fundamentals": {
         "revenue_growth": 0.117,
         "earnings_growth": -0.044,
         "roe": 0.19295,
         "margin": 0.15549,
-        "pe": 16.917416,
-        "pb": 3.0702202,
+        "pe": 18.079315,
+        "pb": 3.2694328,
         "sector": "Technology"
       },
       "scores": {
-        "total": 31.2,
+        "total": 30.0,
         "growth": 18.9,
         "profitability": 45.9,
         "momentum": 16.2,
-        "valuation": 62.2
+        "valuation": 54.1
       }
     },
     {
       "code": "3436",
       "name": "ＳＵＭＣＯ",
       "symbol": "3436.T",
-      "price": 2267.0,
-      "change_1d_pct": 2.32,
+      "price": 2496.0,
+      "change_1d_pct": 10.1,
       "ma13w": 2653.92,
       "ma26w": 3296.42,
       "golden_cross_active": false,
       "return_13w_pct": -40.19,
       "relative_topix_13w_pct": -33.1,
-      "distance_52w_high_pct": -57.28,
+      "distance_52w_high_pct": -52.97,
       "fundamentals": {
         "revenue_growth": 0.186,
         "earnings_growth": null,
         "roe": -0.02779,
         "margin": -0.03891,
         "pe": null,
-        "pb": 1.402011,
+        "pb": 1.5436345,
         "sector": "Technology"
       },
       "scores": {
-        "total": 29.6,
-        "growth": 40.5,
+        "total": 29.9,
+        "growth": 37.8,
         "profitability": 2.7,
-        "momentum": 10.8,
+        "momentum": 13.5,
         "valuation": 100.0
       }
     },
@@ -1371,21 +1371,21 @@
       "code": "6594",
       "name": "ニデック",
       "symbol": "6594.T",
-      "price": 1646.0,
-      "change_1d_pct": 0.43,
+      "price": 1656.0,
+      "change_1d_pct": 0.61,
       "ma13w": 2082.46,
       "ma26w": 2366.0,
       "golden_cross_active": false,
       "return_13w_pct": -39.22,
       "relative_topix_13w_pct": -32.14,
-      "distance_52w_high_pct": -43.22,
+      "distance_52w_high_pct": -42.88,
       "fundamentals": {
         "revenue_growth": 0.085,
         "earnings_growth": null,
         "roe": -0.61326003,
         "margin": 0.034730002,
         "pe": null,
-        "pb": 2.3758662,
+        "pb": 2.3903003,
         "sector": "Industrials"
       },
       "scores": {
@@ -1400,57 +1400,57 @@
       "code": "9984",
       "name": "ソフトバンクグループ",
       "symbol": "9984.T",
-      "price": 3135.0,
-      "change_1d_pct": -3.09,
+      "price": 3409.0,
+      "change_1d_pct": 8.74,
       "ma13w": 4885.73,
       "ma26w": 5429.98,
       "golden_cross_active": false,
       "return_13w_pct": -42.12,
       "relative_topix_13w_pct": -35.04,
-      "distance_52w_high_pct": -63.68,
+      "distance_52w_high_pct": -60.51,
       "fundamentals": {
         "revenue_growth": 0.156,
         "earnings_growth": null,
         "roe": 0.09764,
         "margin": -0.06266,
-        "pe": 13.281084,
-        "pb": 1.0896964,
+        "pe": 15.124224,
+        "pb": 1.1849363,
         "sector": "Communication Services"
       },
       "scores": {
-        "total": 23.0,
-        "growth": 32.4,
+        "total": 21.5,
+        "growth": 29.7,
         "profitability": 5.4,
         "momentum": 2.7,
-        "valuation": 83.8
+        "valuation": 78.4
       }
     },
     {
       "code": "6254",
       "name": "野村マイクロ・サイエンス",
       "symbol": "6254.T",
-      "price": 2214.0,
-      "change_1d_pct": -1.51,
+      "price": 2333.0,
+      "change_1d_pct": 5.37,
       "ma13w": 2919.38,
       "ma26w": 3570.27,
       "golden_cross_active": false,
       "return_13w_pct": -38.23,
       "relative_topix_13w_pct": -31.15,
-      "distance_52w_high_pct": -59.38,
+      "distance_52w_high_pct": -57.19,
       "fundamentals": {
         "revenue_growth": 0.167,
         "earnings_growth": null,
         "roe": 0.05804,
         "margin": 0.08908,
-        "pe": 40.159622,
-        "pb": 2.227615,
+        "pe": 42.96501,
+        "pb": 2.347347,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 19.3,
-        "growth": 37.8,
+        "total": 17.7,
+        "growth": 35.1,
         "profitability": 10.8,
-        "momentum": 13.5,
+        "momentum": 10.8,
         "valuation": 16.2
       }
     }
@@ -1459,37 +1459,37 @@
     {
       "label": "Technology",
       "count": 17,
-      "change_1d_pct": 1.27
-    },
-    {
-      "label": "Consumer Cyclical",
-      "count": 5,
-      "change_1d_pct": 0.41
+      "change_1d_pct": 5.99
     },
     {
       "label": "Industrials",
       "count": 6,
-      "change_1d_pct": 0.3
-    },
-    {
-      "label": "Consumer Defensive",
-      "count": 1,
-      "change_1d_pct": 0.11
-    },
-    {
-      "label": "Communication Services",
-      "count": 3,
-      "change_1d_pct": -0.03
-    },
-    {
-      "label": "Financial Services",
-      "count": 3,
-      "change_1d_pct": -0.2
+      "change_1d_pct": 4.06
     },
     {
       "label": "Basic Materials",
       "count": 3,
-      "change_1d_pct": -0.76
+      "change_1d_pct": 3.38
+    },
+    {
+      "label": "Consumer Defensive",
+      "count": 1,
+      "change_1d_pct": 1.94
+    },
+    {
+      "label": "Financial Services",
+      "count": 3,
+      "change_1d_pct": 1.42
+    },
+    {
+      "label": "Communication Services",
+      "count": 3,
+      "change_1d_pct": 1.37
+    },
+    {
+      "label": "Consumer Cyclical",
+      "count": 5,
+      "change_1d_pct": -0.02
     }
   ],
   "disclosures": []
