@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-08T07:58:37+09:00",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-09T06:26:51+09:00",
+  "as_of": "2026-12-07",
   "source_notes": [
     "株価・基本指標: Yahoo Finance（yfinance）",
     "適時開示: TDnet公開情報"
@@ -9,8 +9,8 @@
   "market": [
     {
       "label": "日経平均",
-      "value": 59944.73,
-      "change_1d_pct": -2.7
+      "value": 59623.359,
+      "change_1d_pct": -0.54
     },
     {
       "label": "TOPIX連動ETF",
@@ -24,8 +24,8 @@
     },
     {
       "label": "ドル円",
-      "value": 160.341,
-      "change_1d_pct": -0.37
+      "value": 160.758,
+      "change_1d_pct": 0.01
     }
   ],
   "watchlist_count": 10,
@@ -48,8 +48,8 @@
         "earnings_growth": 0.678,
         "roe": 0.39708,
         "margin": 0.21504,
-        "pe": 35.653362,
-        "pb": 12.673483,
+        "pe": 37.01887,
+        "pb": 13.158592,
         "sector": "Communication Services"
       },
       "scores": {
@@ -77,8 +77,8 @@
         "earnings_growth": 1.45,
         "roe": 0.65352,
         "margin": 0.49997002,
-        "pe": 35.256493,
-        "pb": 17.513964,
+        "pe": 33.39846,
+        "pb": 17.674728,
         "sector": "Technology"
       },
       "scores": {
@@ -106,16 +106,16 @@
         "earnings_growth": 1.187,
         "roe": 0.11677,
         "margin": 0.030769998,
-        "pe": 18.62899,
-        "pb": 1.9970442,
+        "pe": 18.440607,
+        "pb": 1.9768493,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 61.5,
+        "total": 61.9,
         "growth": 86.5,
         "profitability": 13.5,
         "momentum": 81.1,
-        "valuation": 54.1
+        "valuation": 56.8
       }
     },
     {
@@ -135,8 +135,8 @@
         "earnings_growth": 0.363,
         "roe": 0.121070005,
         "margin": 0.13274999,
-        "pe": 19.675356,
-        "pb": 1.4766548,
+        "pe": 19.635054,
+        "pb": 1.4625595,
         "sector": "Consumer Cyclical"
       },
       "scores": {
@@ -164,8 +164,8 @@
         "earnings_growth": 0.273,
         "roe": 0.15049,
         "margin": 0.15024,
-        "pe": 20.123486,
-        "pb": 2.8938432,
+        "pe": 19.834162,
+        "pb": 2.8590105,
         "sector": "Technology"
       },
       "scores": {
@@ -193,45 +193,16 @@
         "earnings_growth": 0.16,
         "roe": 0.12824,
         "margin": 0.17514,
-        "pe": 17.612534,
-        "pb": 2.1285322,
+        "pe": 17.37565,
+        "pb": 2.0982146,
         "sector": "Basic Materials"
       },
       "scores": {
-        "total": 54.7,
+        "total": 55.9,
         "growth": 24.3,
         "profitability": 37.8,
         "momentum": 86.5,
-        "valuation": 59.5
-      }
-    },
-    {
-      "code": "7203",
-      "name": "トヨタ自動車",
-      "symbol": "7203.T",
-      "price": 3484.0,
-      "change_1d_pct": 0.29,
-      "ma13w": 3154.42,
-      "ma26w": 3045.04,
-      "golden_cross_active": true,
-      "return_13w_pct": 14.68,
-      "relative_topix_13w_pct": 18.49,
-      "distance_52w_high_pct": -11.66,
-      "fundamentals": {
-        "revenue_growth": 0.086,
-        "earnings_growth": -0.101,
-        "roe": 0.115839995,
-        "margin": 0.074640006,
-        "pe": 10.065291,
-        "pb": 1.0958257,
-        "sector": "Consumer Cyclical"
-      },
-      "scores": {
-        "total": 52.8,
-        "growth": 10.8,
-        "profitability": 18.9,
-        "momentum": 89.2,
-        "valuation": 94.6
+        "valuation": 67.6
       }
     },
     {
@@ -251,16 +222,45 @@
         "earnings_growth": 0.208,
         "roe": 0.09369001,
         "margin": 0.13756,
-        "pe": 21.948227,
-        "pb": 1.9706875,
+        "pe": 21.175316,
+        "pb": 1.9012893,
         "sector": "Consumer Cyclical"
       },
       "scores": {
-        "total": 52.3,
+        "total": 53.1,
         "growth": 27.0,
         "profitability": 21.6,
         "momentum": 97.3,
-        "valuation": 40.5
+        "valuation": 45.9
+      }
+    },
+    {
+      "code": "7203",
+      "name": "トヨタ自動車",
+      "symbol": "7203.T",
+      "price": 3484.0,
+      "change_1d_pct": 0.29,
+      "ma13w": 3154.42,
+      "ma26w": 3045.04,
+      "golden_cross_active": true,
+      "return_13w_pct": 14.68,
+      "relative_topix_13w_pct": 18.49,
+      "distance_52w_high_pct": -11.66,
+      "fundamentals": {
+        "revenue_growth": 0.086,
+        "earnings_growth": -0.101,
+        "roe": 0.115839995,
+        "margin": 0.074640006,
+        "pe": 9.905838,
+        "pb": 1.0753812,
+        "sector": "Consumer Cyclical"
+      },
+      "scores": {
+        "total": 52.8,
+        "growth": 10.8,
+        "profitability": 18.9,
+        "momentum": 89.2,
+        "valuation": 94.6
       }
     },
     {
@@ -280,16 +280,16 @@
         "earnings_growth": -0.05,
         "roe": 0.119090006,
         "margin": 0.13555,
-        "pe": 21.825926,
-        "pb": 2.4509058,
+        "pe": 21.559755,
+        "pb": 2.4210167,
         "sector": "Technology"
       },
       "scores": {
-        "total": 51.7,
+        "total": 52.1,
         "growth": 13.5,
         "profitability": 32.4,
         "momentum": 100.0,
-        "valuation": 35.1
+        "valuation": 37.8
       }
     },
     {
@@ -309,16 +309,16 @@
         "earnings_growth": -0.279,
         "roe": 0.15377,
         "margin": 0.19795,
-        "pe": 22.050495,
-        "pb": 3.2817266,
+        "pe": 21.821913,
+        "pb": 3.2477071,
         "sector": "Communication Services"
       },
       "scores": {
-        "total": 38.5,
+        "total": 38.9,
         "growth": 2.7,
         "profitability": 48.6,
         "momentum": 59.5,
-        "valuation": 32.4
+        "valuation": 35.1
       }
     }
   ],
@@ -340,8 +340,8 @@
         "earnings_growth": 0.678,
         "roe": 0.39708,
         "margin": 0.21504,
-        "pe": 35.653362,
-        "pb": 12.673483,
+        "pe": 37.01887,
+        "pb": 13.158592,
         "sector": "Communication Services"
       },
       "scores": {
@@ -369,8 +369,8 @@
         "earnings_growth": 1.45,
         "roe": 0.65352,
         "margin": 0.49997002,
-        "pe": 35.256493,
-        "pb": 17.513964,
+        "pe": 33.39846,
+        "pb": 17.674728,
         "sector": "Technology"
       },
       "scores": {
@@ -398,16 +398,16 @@
         "earnings_growth": 1.187,
         "roe": 0.11677,
         "margin": 0.030769998,
-        "pe": 18.62899,
-        "pb": 1.9970442,
+        "pe": 18.440607,
+        "pb": 1.9768493,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 61.5,
+        "total": 61.9,
         "growth": 86.5,
         "profitability": 13.5,
         "momentum": 81.1,
-        "valuation": 54.1
+        "valuation": 56.8
       }
     },
     {
@@ -427,8 +427,8 @@
         "earnings_growth": 0.363,
         "roe": 0.121070005,
         "margin": 0.13274999,
-        "pe": 19.675356,
-        "pb": 1.4766548,
+        "pe": 19.635054,
+        "pb": 1.4625595,
         "sector": "Consumer Cyclical"
       },
       "scores": {
@@ -456,8 +456,8 @@
         "earnings_growth": 0.273,
         "roe": 0.15049,
         "margin": 0.15024,
-        "pe": 20.123486,
-        "pb": 2.8938432,
+        "pe": 19.834162,
+        "pb": 2.8590105,
         "sector": "Technology"
       },
       "scores": {
@@ -485,45 +485,16 @@
         "earnings_growth": 0.16,
         "roe": 0.12824,
         "margin": 0.17514,
-        "pe": 17.612534,
-        "pb": 2.1285322,
+        "pe": 17.37565,
+        "pb": 2.0982146,
         "sector": "Basic Materials"
       },
       "scores": {
-        "total": 54.7,
+        "total": 55.9,
         "growth": 24.3,
         "profitability": 37.8,
         "momentum": 86.5,
-        "valuation": 59.5
-      }
-    },
-    {
-      "code": "7203",
-      "name": "トヨタ自動車",
-      "symbol": "7203.T",
-      "price": 3484.0,
-      "change_1d_pct": 0.29,
-      "ma13w": 3154.42,
-      "ma26w": 3045.04,
-      "golden_cross_active": true,
-      "return_13w_pct": 14.68,
-      "relative_topix_13w_pct": 18.49,
-      "distance_52w_high_pct": -11.66,
-      "fundamentals": {
-        "revenue_growth": 0.086,
-        "earnings_growth": -0.101,
-        "roe": 0.115839995,
-        "margin": 0.074640006,
-        "pe": 10.065291,
-        "pb": 1.0958257,
-        "sector": "Consumer Cyclical"
-      },
-      "scores": {
-        "total": 52.8,
-        "growth": 10.8,
-        "profitability": 18.9,
-        "momentum": 89.2,
-        "valuation": 94.6
+        "valuation": 67.6
       }
     },
     {
@@ -543,16 +514,45 @@
         "earnings_growth": 0.208,
         "roe": 0.09369001,
         "margin": 0.13756,
-        "pe": 21.948227,
-        "pb": 1.9706875,
+        "pe": 21.175316,
+        "pb": 1.9012893,
         "sector": "Consumer Cyclical"
       },
       "scores": {
-        "total": 52.3,
+        "total": 53.1,
         "growth": 27.0,
         "profitability": 21.6,
         "momentum": 97.3,
-        "valuation": 40.5
+        "valuation": 45.9
+      }
+    },
+    {
+      "code": "7203",
+      "name": "トヨタ自動車",
+      "symbol": "7203.T",
+      "price": 3484.0,
+      "change_1d_pct": 0.29,
+      "ma13w": 3154.42,
+      "ma26w": 3045.04,
+      "golden_cross_active": true,
+      "return_13w_pct": 14.68,
+      "relative_topix_13w_pct": 18.49,
+      "distance_52w_high_pct": -11.66,
+      "fundamentals": {
+        "revenue_growth": 0.086,
+        "earnings_growth": -0.101,
+        "roe": 0.115839995,
+        "margin": 0.074640006,
+        "pe": 9.905838,
+        "pb": 1.0753812,
+        "sector": "Consumer Cyclical"
+      },
+      "scores": {
+        "total": 52.8,
+        "growth": 10.8,
+        "profitability": 18.9,
+        "momentum": 89.2,
+        "valuation": 94.6
       }
     },
     {
@@ -572,16 +572,16 @@
         "earnings_growth": -0.05,
         "roe": 0.119090006,
         "margin": 0.13555,
-        "pe": 21.825926,
-        "pb": 2.4509058,
+        "pe": 21.559755,
+        "pb": 2.4210167,
         "sector": "Technology"
       },
       "scores": {
-        "total": 51.7,
+        "total": 52.1,
         "growth": 13.5,
         "profitability": 32.4,
         "momentum": 100.0,
-        "valuation": 35.1
+        "valuation": 37.8
       }
     },
     {
@@ -601,16 +601,16 @@
         "earnings_growth": -0.279,
         "roe": 0.15377,
         "margin": 0.19795,
-        "pe": 22.050495,
-        "pb": 3.2817266,
+        "pe": 21.821913,
+        "pb": 3.2477071,
         "sector": "Communication Services"
       },
       "scores": {
-        "total": 38.5,
+        "total": 38.9,
         "growth": 2.7,
         "profitability": 48.6,
         "momentum": 59.5,
-        "valuation": 32.4
+        "valuation": 35.1
       }
     },
     {
@@ -630,8 +630,8 @@
         "earnings_growth": 1.492,
         "roe": 0.20548001,
         "margin": 0.28488,
-        "pe": 11.043813,
-        "pb": 1.9262882,
+        "pe": 11.716795,
+        "pb": 2.0436714,
         "sector": "Technology"
       },
       "scores": {
@@ -659,16 +659,16 @@
         "earnings_growth": 2.482,
         "roe": 0.31354,
         "margin": 0.31689,
-        "pe": 16.076687,
-        "pb": 3.976401,
+        "pe": 16.480852,
+        "pb": 4.127156,
         "sector": "Technology"
       },
       "scores": {
-        "total": 69.7,
+        "total": 69.3,
         "growth": 100.0,
         "profitability": 91.9,
         "momentum": 37.8,
-        "valuation": 56.8
+        "valuation": 54.1
       }
     },
     {
@@ -688,8 +688,8 @@
         "earnings_growth": 0.114,
         "roe": 0.09552,
         "margin": 0.46217,
-        "pe": 13.231677,
-        "pb": 1.5938325,
+        "pe": 13.528557,
+        "pb": 1.6081512,
         "sector": "Financial Services"
       },
       "scores": {
@@ -717,8 +717,8 @@
         "earnings_growth": 0.838,
         "roe": 0.2899,
         "margin": 0.21322,
-        "pe": 9.496553,
-        "pb": 2.3630514,
+        "pe": 9.251531,
+        "pb": 2.3817785,
         "sector": "Consumer Cyclical"
       },
       "scores": {
@@ -746,8 +746,8 @@
         "earnings_growth": 0.24,
         "roe": 0.22297001,
         "margin": 0.18396999,
-        "pe": 45.025654,
-        "pb": 8.572108,
+        "pe": 44.346024,
+        "pb": 8.442718,
         "sector": "Consumer Cyclical"
       },
       "scores": {
@@ -756,35 +756,6 @@
         "profitability": 62.2,
         "momentum": 91.9,
         "valuation": 5.4
-      }
-    },
-    {
-      "code": "6273",
-      "name": "ＳＭＣ",
-      "symbol": "6273.T",
-      "price": 60510.0,
-      "change_1d_pct": -0.79,
-      "ma13w": 64346.92,
-      "ma26w": 67988.08,
-      "golden_cross_active": false,
-      "return_13w_pct": -8.51,
-      "relative_topix_13w_pct": -4.69,
-      "distance_52w_high_pct": -28.44,
-      "fundamentals": {
-        "revenue_growth": 0.413,
-        "earnings_growth": 0.392,
-        "roe": 0.105270006,
-        "margin": 0.25878,
-        "pe": 17.7901,
-        "pb": 1.7534393,
-        "sector": "Industrials"
-      },
-      "scores": {
-        "total": 57.7,
-        "growth": 64.9,
-        "profitability": 51.4,
-        "momentum": 54.1,
-        "valuation": 64.9
       }
     },
     {
@@ -804,8 +775,8 @@
         "earnings_growth": 2.422,
         "roe": 0.09661999,
         "margin": 0.081140004,
-        "pe": 15.760564,
-        "pb": 1.3771534,
+        "pe": 16.217476,
+        "pb": 1.4267917,
         "sector": "Industrials"
       },
       "scores": {
@@ -814,6 +785,35 @@
         "profitability": 16.2,
         "momentum": 51.4,
         "valuation": 73.0
+      }
+    },
+    {
+      "code": "6273",
+      "name": "ＳＭＣ",
+      "symbol": "6273.T",
+      "price": 60510.0,
+      "change_1d_pct": -0.79,
+      "ma13w": 64346.92,
+      "ma26w": 67988.08,
+      "golden_cross_active": false,
+      "return_13w_pct": -8.51,
+      "relative_topix_13w_pct": -4.69,
+      "distance_52w_high_pct": -28.44,
+      "fundamentals": {
+        "revenue_growth": 0.413,
+        "earnings_growth": 0.392,
+        "roe": 0.105270006,
+        "margin": 0.25878,
+        "pe": 18.437601,
+        "pb": 1.8316791,
+        "sector": "Industrials"
+      },
+      "scores": {
+        "total": 56.9,
+        "growth": 64.9,
+        "profitability": 51.4,
+        "momentum": 54.1,
+        "valuation": 59.5
       }
     },
     {
@@ -833,16 +833,16 @@
         "earnings_growth": 0.388,
         "roe": 0.20321,
         "margin": 0.2184,
-        "pe": 19.68889,
-        "pb": 3.347157,
+        "pe": 20.328356,
+        "pb": 3.4721,
         "sector": "Technology"
       },
       "scores": {
-        "total": 56.3,
+        "total": 55.5,
         "growth": 56.8,
         "profitability": 73.0,
         "momentum": 48.6,
-        "valuation": 45.9
+        "valuation": 40.5
       }
     },
     {
@@ -862,16 +862,16 @@
         "earnings_growth": 0.176,
         "roe": 0.16933,
         "margin": 0.24141,
-        "pe": 13.1506,
-        "pb": 2.068012,
+        "pe": 13.448311,
+        "pb": 2.1148288,
         "sector": "Basic Materials"
       },
       "scores": {
-        "total": 55.1,
+        "total": 55.5,
         "growth": 54.1,
         "profitability": 70.3,
         "momentum": 35.1,
-        "valuation": 78.4
+        "valuation": 81.1
       }
     },
     {
@@ -891,8 +891,8 @@
         "earnings_growth": 0.739,
         "roe": 0.33804,
         "margin": 0.28266,
-        "pe": 47.907806,
-        "pb": 8.596612,
+        "pe": 49.295616,
+        "pb": 9.058674,
         "sector": "Technology"
       },
       "scores": {
@@ -901,35 +901,6 @@
         "profitability": 89.2,
         "momentum": 29.7,
         "valuation": 2.7
-      }
-    },
-    {
-      "code": "6146",
-      "name": "ディスコ",
-      "symbol": "6146.T",
-      "price": 45170.0,
-      "change_1d_pct": -1.29,
-      "ma13w": 50213.08,
-      "ma26w": 58786.92,
-      "golden_cross_active": false,
-      "return_13w_pct": -15.69,
-      "relative_topix_13w_pct": -11.87,
-      "distance_52w_high_pct": -48.95,
-      "fundamentals": {
-        "revenue_growth": 0.364,
-        "earnings_growth": 0.44,
-        "roe": 0.27926,
-        "margin": 0.44409,
-        "pe": 30.716606,
-        "pb": 7.7975216,
-        "sector": "Technology"
-      },
-      "scores": {
-        "total": 53.8,
-        "growth": 62.2,
-        "profitability": 94.6,
-        "momentum": 32.4,
-        "valuation": 21.6
       }
     },
     {
@@ -949,16 +920,45 @@
         "earnings_growth": 0.217,
         "roe": 0.11748999,
         "margin": 0.25356,
-        "pe": 21.75753,
-        "pb": 2.296357,
+        "pe": 21.309603,
+        "pb": 2.3269374,
         "sector": "Basic Materials"
       },
       "scores": {
-        "total": 53.0,
+        "total": 53.8,
         "growth": 40.5,
         "profitability": 54.1,
         "momentum": 67.6,
-        "valuation": 37.8
+        "valuation": 43.2
+      }
+    },
+    {
+      "code": "6146",
+      "name": "ディスコ",
+      "symbol": "6146.T",
+      "price": 45170.0,
+      "change_1d_pct": -1.29,
+      "ma13w": 50213.08,
+      "ma26w": 58786.92,
+      "golden_cross_active": false,
+      "return_13w_pct": -15.69,
+      "relative_topix_13w_pct": -11.87,
+      "distance_52w_high_pct": -48.95,
+      "fundamentals": {
+        "revenue_growth": 0.364,
+        "earnings_growth": 0.44,
+        "roe": 0.27926,
+        "margin": 0.44409,
+        "pe": 32.40964,
+        "pb": 8.227361,
+        "sector": "Technology"
+      },
+      "scores": {
+        "total": 53.4,
+        "growth": 62.2,
+        "profitability": 94.6,
+        "momentum": 32.4,
+        "valuation": 18.9
       }
     },
     {
@@ -978,16 +978,16 @@
         "earnings_growth": -0.085,
         "roe": 0.081099994,
         "margin": 0.32884,
-        "pe": 14.17047,
-        "pb": 1.4714893,
+        "pe": 14.1370535,
+        "pb": 1.4892007,
         "sector": "Financial Services"
       },
       "scores": {
-        "total": 52.0,
+        "total": 52.5,
         "growth": 8.1,
         "profitability": 67.6,
         "momentum": 62.2,
-        "valuation": 75.7
+        "valuation": 78.4
       }
     },
     {
@@ -1007,45 +1007,16 @@
         "earnings_growth": 0.694,
         "roe": 0.16048999,
         "margin": 0.21609,
-        "pe": 16.581104,
-        "pb": 2.4986324,
+        "pe": 17.221148,
+        "pb": 2.5950816,
         "sector": "Technology"
       },
       "scores": {
-        "total": 50.4,
+        "total": 50.0,
         "growth": 70.3,
         "profitability": 56.8,
         "momentum": 24.3,
-        "valuation": 67.6
-      }
-    },
-    {
-      "code": "6323",
-      "name": "ローツェ",
-      "symbol": "6323.T",
-      "price": 2841.0,
-      "change_1d_pct": -3.14,
-      "ma13w": 3584.35,
-      "ma26w": 3945.79,
-      "golden_cross_active": false,
-      "return_13w_pct": -21.79,
-      "relative_topix_13w_pct": -17.97,
-      "distance_52w_high_pct": -44.66,
-      "fundamentals": {
-        "revenue_growth": 0.307,
-        "earnings_growth": 0.365,
-        "roe": 0.16409999,
-        "margin": 0.26613,
-        "pe": 20.508194,
-        "pb": 3.361231,
-        "sector": "Technology"
-      },
-      "scores": {
-        "total": 49.7,
-        "growth": 59.5,
-        "profitability": 75.7,
-        "momentum": 27.0,
-        "valuation": 43.2
+        "valuation": 64.9
       }
     },
     {
@@ -1065,16 +1036,16 @@
         "earnings_growth": 0.985,
         "roe": 0.20579,
         "margin": 0.1079,
-        "pe": 26.658752,
-        "pb": 5.304693,
+        "pe": 26.615526,
+        "pb": 5.391717,
         "sector": "Consumer Defensive"
       },
       "scores": {
-        "total": 48.9,
+        "total": 49.3,
         "growth": 78.4,
         "profitability": 40.5,
         "momentum": 43.2,
-        "valuation": 27.0
+        "valuation": 29.7
       }
     },
     {
@@ -1094,8 +1065,8 @@
         "earnings_growth": -0.434,
         "roe": 0.31055,
         "margin": 0.4352,
-        "pe": 47.9341,
-        "pb": 13.730774,
+        "pe": 49.372623,
+        "pb": 14.2513895,
         "sector": "Technology"
       },
       "scores": {
@@ -1104,6 +1075,35 @@
         "profitability": 97.3,
         "momentum": 70.3,
         "valuation": 0.0
+      }
+    },
+    {
+      "code": "6323",
+      "name": "ローツェ",
+      "symbol": "6323.T",
+      "price": 2841.0,
+      "change_1d_pct": -3.14,
+      "ma13w": 3584.35,
+      "ma26w": 3945.79,
+      "golden_cross_active": false,
+      "return_13w_pct": -21.79,
+      "relative_topix_13w_pct": -17.97,
+      "distance_52w_high_pct": -44.66,
+      "fundamentals": {
+        "revenue_growth": 0.307,
+        "earnings_growth": 0.365,
+        "roe": 0.16409999,
+        "margin": 0.26613,
+        "pe": 21.65596,
+        "pb": 3.5493464,
+        "sector": "Technology"
+      },
+      "scores": {
+        "total": 48.1,
+        "growth": 59.5,
+        "profitability": 75.7,
+        "momentum": 27.0,
+        "valuation": 32.4
       }
     },
     {
@@ -1123,8 +1123,8 @@
         "earnings_growth": 0.789,
         "roe": 0.20552999,
         "margin": 0.20408002,
-        "pe": 14.608067,
-        "pb": 2.740197,
+        "pe": 15.344754,
+        "pb": 2.8783855,
         "sector": "Technology"
       },
       "scores": {
@@ -1152,8 +1152,8 @@
         "earnings_growth": -0.247,
         "roe": 0.12314,
         "margin": 0.13,
-        "pe": 12.845737,
-        "pb": 1.4642371,
+        "pe": 12.707788,
+        "pb": 1.4597679,
         "sector": "Financial Services"
       },
       "scores": {
@@ -1181,16 +1181,16 @@
         "earnings_growth": -0.086,
         "roe": 0.09353,
         "margin": 0.15644,
-        "pe": 27.704844,
-        "pb": 2.392438,
+        "pe": 30.351439,
+        "pb": 2.5996263,
         "sector": "Technology"
       },
       "scores": {
-        "total": 40.1,
+        "total": 39.7,
         "growth": 16.2,
         "profitability": 24.3,
         "momentum": 73.0,
-        "valuation": 29.7
+        "valuation": 27.0
       }
     },
     {
@@ -1210,8 +1210,8 @@
         "earnings_growth": 0.635,
         "roe": 0.18157,
         "margin": 0.19802,
-        "pe": 29.617401,
-        "pb": 4.9442153,
+        "pe": 32.534584,
+        "pb": 5.5317345,
         "sector": "Technology"
       },
       "scores": {
@@ -1239,8 +1239,8 @@
         "earnings_growth": 1.218,
         "roe": 0.14125,
         "margin": 0.17789,
-        "pe": 39.436142,
-        "pb": 5.4412575,
+        "pe": 40.19701,
+        "pb": 5.5462394,
         "sector": "Technology"
       },
       "scores": {
@@ -1268,16 +1268,16 @@
         "earnings_growth": 0.313,
         "roe": 0.06301,
         "margin": 0.048130002,
-        "pe": 37.548763,
-        "pb": 2.3318102,
+        "pe": 37.397762,
+        "pb": 2.3385398,
         "sector": "Industrials"
       },
       "scores": {
-        "total": 33.1,
+        "total": 33.5,
         "growth": 48.6,
         "profitability": 8.1,
         "momentum": 45.9,
-        "valuation": 18.9
+        "valuation": 21.6
       }
     },
     {
@@ -1298,7 +1298,7 @@
         "roe": -0.02779,
         "margin": -0.03891,
         "pe": null,
-        "pb": 1.3729442,
+        "pb": 1.4140707,
         "sector": "Technology"
       },
       "scores": {
@@ -1326,8 +1326,8 @@
         "earnings_growth": -0.044,
         "roe": 0.19295,
         "margin": 0.15549,
-        "pe": 16.601435,
-        "pb": 2.9823322,
+        "pe": 17.061949,
+        "pb": 3.085454,
         "sector": "Technology"
       },
       "scores": {
@@ -1356,7 +1356,7 @@
         "roe": -0.61326003,
         "margin": 0.034730002,
         "pe": null,
-        "pb": 2.2935913,
+        "pb": 2.282044,
         "sector": "Industrials"
       },
       "scores": {
@@ -1384,16 +1384,16 @@
         "earnings_growth": null,
         "roe": 0.09764,
         "margin": -0.06266,
-        "pe": 14.059619,
-        "pb": 1.0869157,
+        "pe": 14.915706,
+        "pb": 1.1685995,
         "sector": "Communication Services"
       },
       "scores": {
-        "total": 20.9,
+        "total": 20.1,
         "growth": 29.7,
         "profitability": 5.4,
         "momentum": 0.0,
-        "valuation": 81.1
+        "valuation": 75.7
       }
     },
     {
@@ -1413,8 +1413,8 @@
         "earnings_growth": null,
         "roe": 0.05804,
         "margin": 0.08908,
-        "pe": 39.252506,
-        "pb": 2.2084982,
+        "pe": 40.915596,
+        "pb": 2.3020701,
         "sector": "Industrials"
       },
       "scores": {
