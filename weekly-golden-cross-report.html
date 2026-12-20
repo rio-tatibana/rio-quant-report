@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="週足ゴールデンクロス銘柄スクリーニング｜13週移動平均が52週移動平均を上抜けた時価総額200億ドル以上の米国株をセクター別に一覧表示">
+  <title>週足ゴールデンクロス銘柄スクリーニング | rioの勝手にクオンツ分析</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="mobile-bar">
+    <a class="logo" href="index.html">rio<span>Quant</span></a>
+    <button class="sidebar-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <a class="logo" href="index.html">rio<span>Quant</span></a>
+        <span class="tagline">数字で見る米国株・マーケット分析</span>
+      </div>
+      <nav></nav>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <div class="page">
+    <main>
+    <section class="report-hero">
+      <div class="container">
+        <div class="eyebrow">WEEKLY GOLDEN CROSS SCREENING</div>
+        <h1>週足ゴールデンクロス銘柄スクリーニング</h1>
+        <p>米国上場・時価総額200億ドル以上の個別株のうち、週足で13週移動平均線(約3か月)が52週移動平均線(約1年)を上回っている銘柄をスクリーニングしています。日足よりも長い時間軸で、上昇トレンドに入った銘柄をセクター別に確認できます。</p>
+        <div class="methodology">
+          <b>このレポートについて</b><br>
+          週足の終値(yfinance)から13週・52週の移動平均を計算し、機械的に判定しています。時価総額はNasdaq公式データとmoomoo OpenAPI、業種はmoomooの分類で、セクターはその業種を11分類にまとめたものです。まだ終わっていない週の足は使いません。直近4週以内に上抜けた銘柄には「直近クロス」の印を付けています。投資助言ではありません。
+        </div>
+        <div class="gc-controls">
+          <label for="gcDateSelect">表示する週：</label>
+          <select id="gcDateSelect"></select>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gc-kpis" id="gcKpis"></div>
+        <div class="gc-filters" id="gcModeFilters">
+          <button class="gc-filter-btn active" data-mode="all">上抜け中のすべて</button>
+          <button class="gc-filter-btn" data-mode="fresh">直近4週以内に上抜けた銘柄だけ</button>
+        </div>
+        <div class="gc-filters" id="gcFilters"></div>
+        <div class="card">
+          <h2 style="font:var(--text-h2);margin:0 0 4px">該当銘柄一覧</h2>
+          <p class="section-note" style="margin-top:0" id="gcTableNote">読み込み中...</p>
+          <div class="table-wrap">
+            <table class="data" id="gcTable">
+              <thead id="gcTableHead"></thead>
+              <tbody id="gcTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <p class="table-note">※「乖離」は13週線が52週線を何%上回っているかです。「クロス週」は13週線が52週線を上抜けた週(金曜日付)で、直近4週以内に上抜けた銘柄だけ表示しています。</p>
+        <p class="table-note">※本レポートは公開市場データ(yfinance・Nasdaq・moomoo OpenAPI)に基づく機械的な判定であり、投資助言ではありません。ゴールデンクロスは過去の価格から計算するテクニカル指標で、将来の上昇を保証するものではありません。投資判断はご自身の責任で行ってください。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><div class="logo">rio<span>Quant</span></div><p>rioの勝手にクオンツ分析</p></div>
+      <div class="footer-links"><a href="about.html">運営者情報</a><a href="index.html#method">分析手法</a><a href="disclaimer.html">免責事項</a><a href="privacy-policy.html">プライバシーポリシー</a></div>
+      <p class="copyright">© 2026 rio Quant Research</p>
+    </div>
+  </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="weekly-golden-cross-report.js"></script>
+</body>
+</html>
