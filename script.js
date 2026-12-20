@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   { href: 'earnings-week-2026-11-02.html', label: '週間決算レビュー' },
   { href: 'golden-cross-report.html', label: 'ゴールデンクロス' },
   { href: 'weekly-golden-cross-report.html', label: '週足ゴールデンクロス' },
+  { href: 'quant-grades-report.html', label: '購入候補 クオンツ成績表' },
   { href: 'energy-peers-report.html', label: 'エネルギー比較' },
   { href: 'dell-vs-hpe-report.html', label: 'DELL vs HPE比較' },
   { href: 'dell-vs-hpe-editorial.html', label: 'DELL vs HPE(読み物)' },

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="購入候補19銘柄のクオンツ成績表｜割安度・成長性・収益性・モメンタム・業績予想の修正を、同じセクターの大型株と比べてA+〜Fで評価">
+  <title>購入候補 クオンツ成績表 | rioの勝手にクオンツ分析</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="mobile-bar">
+    <a class="logo" href="index.html">rio<span>Quant</span></a>
+    <button class="sidebar-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <a class="logo" href="index.html">rio<span>Quant</span></a>
+        <span class="tagline">数字で見る米国株・マーケット分析</span>
+      </div>
+      <nav></nav>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <div class="page">
+    <main>
+    <section class="report-hero">
+      <div class="container">
+        <div class="eyebrow">QUANT GRADES</div>
+        <h1>購入候補 クオンツ成績表</h1>
+        <p>購入候補として注目している米国株を、5つの観点(割安度・成長性・収益性・モメンタム・業績予想の修正)で採点しました。成績は、同じセクターの大型株(時価総額200億ドル以上)の中での順位をA+〜Fで表したものです。業種による違い(公益は成長が遅い、など)をならして比べられます。</p>
+        <div class="methodology">
+          <b>このレポートについて</b><br>
+          指標はyfinanceの公開データから計算し、セクターごとに順位を付けています。観点ごとに複数の指標の順位を平均し、もう一度セクター内で順位にしたものが成績です。総合点は5つの観点の平均を1.0〜5.0に直したもので、売買をすすめるものではありません。投資助言ではありません。
+        </div>
+        <div class="gc-controls">
+          <label for="qgDateSelect">データの日付：</label>
+          <select id="qgDateSelect"></select>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gc-kpis" id="qgKpis"></div>
+        <div class="gc-filters" id="qgFilters"></div>
+        <div class="card">
+          <h2 class="qg-card-title">成績一覧</h2>
+          <p class="section-note qg-note-top" id="qgTableNote">読み込み中...</p>
+          <div class="qg-legend" id="qgLegend"></div>
+          <div class="table-wrap">
+            <table class="data qg-table" id="qgTable">
+              <thead id="qgTableHead"></thead>
+              <tbody id="qgTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <p class="table-note">※ 行を押すと、指標ごとの数字と、同じセクターの中央値(真ん中の会社の値)が開きます。「—」はデータがない項目です。</p>
+        <p class="table-note">※ 割安度は数字が低いほど良い評価です。予想PER・EV/EBITDA・株価FCF倍率がマイナス(赤字など)の会社は、その指標で最も低い評価にしています。財務の通貨と株価の通貨が違う海外企業は、株価FCF倍率を計算していません。</p>
+        <p class="table-note">※ 本レポートは公開市場データ(yfinance・Nasdaq・moomoo OpenAPI)に基づく機械的な評価であり、投資助言ではありません。データには遅れや誤りが含まれることがあります。投資判断はご自身の責任で行ってください。</p>
+      </div>
+    </section>
+
+    <section class="section method" id="qgMethod">
+      <div class="container">
+        <h2 class="qg-card-title">計算方法</h2>
+        <div class="qg-method-grid" id="qgMethodGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><div class="logo">rio<span>Quant</span></div><p>rioの勝手にクオンツ分析</p></div>
+      <div class="footer-links"><a href="about.html">運営者情報</a><a href="index.html#method">分析手法</a><a href="disclaimer.html">免責事項</a><a href="privacy-policy.html">プライバシーポリシー</a></div>
+      <p class="copyright">© 2026 rio Quant Research</p>
+    </div>
+  </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="quant-grades-report.js"></script>
+</body>
+</html>
