@@ -58,9 +58,18 @@
             </table>
           </div>
         </div>
-        <p class="table-note">※ 行を押すと、指標ごとの数字と、同じセクターの中央値(真ん中の会社の値)が開きます。「—」はデータがない項目です。</p>
+        <p class="table-note">※ 銘柄名を押すと、ページ下の「強みの解説」へ移ります。行のほかの場所を押すと、指標ごとの数字と、同じセクターの中央値(真ん中の会社の値)が開きます。「—」はデータがない項目です。</p>
         <p class="table-note">※ 割安度は数字が低いほど良い評価です。予想PER・EV/EBITDA・株価FCF倍率がマイナス(赤字など)の会社は、その指標で最も低い評価にしています。財務の通貨と株価の通貨が違う海外企業は、株価FCF倍率を計算していません。</p>
         <p class="table-note">※ 本レポートは公開市場データ(yfinance・Nasdaq・moomoo OpenAPI)に基づく機械的な評価であり、投資助言ではありません。データには遅れや誤りが含まれることがあります。投資判断はご自身の責任で行ってください。</p>
+      </div>
+    </section>
+
+    <section class="section" id="qgNotesSection">
+      <div class="container">
+        <h2 class="qg-card-title">銘柄ごとの強みの解説</h2>
+        <p class="section-note qg-note-top">成績のデータから、同じセクターの大型株や、ほかの購入候補と比べて目立つ点をまとめました。総合点の高い順に並べています。</p>
+        <div class="gc-filters qg-notes-index" id="qgNotesIndex"></div>
+        <div class="qg-notes" id="qgNotes"></div>
       </div>
     </section>
 

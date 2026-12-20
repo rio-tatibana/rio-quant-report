@@ -961,3 +961,30 @@ table.data .qg-factor td:not(:first-child){white-space:nowrap}
 .qg-method-grid h3{margin:0 0 8px;font:var(--text-h3)}
 .qg-method-grid p,.qg-method-grid li{font:var(--text-body-sm);color:var(--text-secondary)}
 .qg-method-grid ul{margin:0;padding-left:18px}
+.qg-ticker-link,.qg-company-link{color:inherit;text-decoration:none}
+.qg-ticker-link{color:var(--accent)}
+.qg-ticker-link:hover,.qg-company-link:hover{text-decoration:underline}
+.qg-notes-index .gc-filter-btn{text-decoration:none;font-family:var(--font-mono)}
+.qg-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.qg-note{background:var(--surface-card);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);box-shadow:var(--shadow-card);padding:20px 22px;scroll-margin-top:72px}
+.qg-note:target{border-color:var(--accent);box-shadow:var(--shadow-elevated)}
+.qg-note-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.qg-note-head .qg-ticker{font:700 18px/1.2 var(--font-mono);color:var(--text-primary)}
+.qg-note-name{font:var(--text-h3);color:var(--text-primary)}
+.qg-note-badges{display:flex;flex-wrap:wrap;gap:6px}
+.qg-note-badge{display:inline-flex;align-items:center;gap:4px;font:var(--text-caption);color:var(--text-tertiary)}
+.qg-note-badge .qg-grade{min-width:26px;padding:3px 4px;font-size:11px}
+.qg-note-sub{margin:6px 0 10px;font:var(--text-caption);color:var(--text-tertiary)}
+.qg-note p{font:var(--text-body-sm);color:var(--text-secondary)}
+.qg-note p b,.qg-note li b{color:var(--text-primary)}
+.qg-note h4{margin:14px 0 6px;font:var(--text-label);color:var(--text-tertiary);letter-spacing:var(--letter-label)}
+.qg-note-list{margin:0;padding:0;list-style:none}
+.qg-note-list li{padding:8px 0;border-bottom:1px solid var(--border-subtle);font:var(--text-body-sm);color:var(--text-secondary)}
+.qg-note-list li:last-child{border-bottom:none}
+.qg-note-list .qg-grade{margin:0 6px;min-width:26px;padding:3px 4px;font-size:11px}
+.qg-note-metric{color:var(--text-primary);font-weight:600}
+.qg-note-val{font:var(--num-sm);color:var(--text-primary);margin-right:4px}
+.qg-note-caution{margin-top:12px;padding:10px 12px;background:var(--caution-bg);border-radius:var(--radius-md)}
+.qg-note-back{display:inline-block;margin-top:12px;font:var(--text-caption);color:var(--accent);text-decoration:none}
+.qg-note-back:hover{text-decoration:underline}
+@media(max-width:560px){.qg-notes{grid-template-columns:1fr}.qg-note{padding:16px}}

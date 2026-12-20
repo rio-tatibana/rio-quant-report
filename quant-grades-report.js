@@ -144,7 +144,7 @@ function renderBody() {
     const rank = s.sector_rank ? `<span class="qg-rank">${s.sector_rank}<small> / ${s.sector_count}</small></span>` : '—';
     const row = `
       <tr class="qg-row${open ? ' open' : ''}" data-ticker="${escHtml(s.ticker)}" aria-expanded="${open}">
-        <td><div class="qg-name"><span class="qg-ticker"><span class="qg-toggle">${open ? '▾' : '▸'}</span>${escHtml(s.ticker)}</span><span class="qg-company">${escHtml(s.name)}</span></div></td>
+        <td><div class="qg-name"><span class="qg-ticker"><span class="qg-toggle">${open ? '▾' : '▸'}</span><a class="qg-ticker-link" href="#note-${escHtml(s.ticker)}" title="${escHtml(s.name)}の強みの解説へ">${escHtml(s.ticker)}</a></span><a class="qg-company qg-company-link" href="#note-${escHtml(s.ticker)}">${escHtml(s.name)}</a></div></td>
         <td>${escHtml(s.sector)}</td>
         <td class="num">${s.price === null ? '—' : '$' + s.price.toFixed(2)}</td>
         <td class="qg-c">${overall}</td>
@@ -157,6 +157,10 @@ function renderBody() {
   const body = document.getElementById('qgTableBody');
   body.innerHTML = html;
   fitDetails();
+  // 銘柄名のリンクは解説へ飛ぶだけにして、行の開け閉めはしない
+  body.querySelectorAll('a.qg-ticker-link, a.qg-company-link').forEach((a) => {
+    a.addEventListener('click', (e) => e.stopPropagation());
+  });
   body.querySelectorAll('tr.qg-row').forEach((tr) => {
     tr.addEventListener('click', () => {
       const t = tr.dataset.ticker;
@@ -215,6 +219,109 @@ function renderLegend() {
     `<span class="qg-legend-text">成績の目安：同じセクターの大型株の中での順位</span>${samples}<span class="qg-legend-text">(A+ ＝ 上位8%、F ＝ 下位8%)</span>`;
 }
 
+
+// ---------------------------------------------------------------------------
+// 銘柄ごとの「強み」の解説。成績のデータから自動で文章にする
+// ---------------------------------------------------------------------------
+const QG_GRADE_TOP = { 'A+': '上位8%', A: '上位15%', 'A-': '上位23%', 'B+': '上位31%' };
+// セクターをまたいで比べても意味が通りやすい指標だけ、19銘柄の中の順位を書く
+const QG_CROSS_OK = ['rev_growth', 'eps_growth', 'rev_growth_next', 'eps_growth_next',
+  'ret_3m', 'ret_6m', 'ret_12m', 'vs_200d', 'eps_rev_30d', 'eps_rev_90d', 'rev_net_30d'];
+
+function metricOf(s, key) {
+  for (const k of QG_FACTOR_KEYS) {
+    const m = s.factors[k].metrics.find((x) => x.key === key);
+    if (m) return m;
+  }
+  return null;
+}
+
+// 購入候補の中で何位か(良い順)。倍率のマイナスは最下位あつかい
+function rankInList(stocks, s, key) {
+  const score = (st) => {
+    const m = metricOf(st, key);
+    if (!m || m.value === null) return null;
+    if (m.lower_is_better) return m.value <= 0 ? -Infinity : -m.value;
+    return m.value;
+  };
+  const mine = score(s);
+  if (mine === null) return null;
+  const vals = stocks.map(score).filter((v) => v !== null);
+  return { rank: vals.filter((v) => v > mine).length + 1, count: vals.length };
+}
+
+function gradeRank(g) {
+  const i = QG_GRADE_ORDER.indexOf(g);
+  return i < 0 ? 99 : i;
+}
+
+function noteHtml(s, stocks) {
+  const d = qgState.data;
+  const factors = QG_FACTOR_KEYS.map((k) => ({ key: k, label: d.factors[k].label, grade: s.factors[k].grade }))
+    .filter((f) => f.grade);
+  const sortedF = factors.slice().sort((a, b) => gradeRank(a.grade) - gradeRank(b.grade));
+  const strongF = sortedF.filter((f) => f.grade[0] === 'A');
+  const best = sortedF[0];
+
+  // 1文目: いちばんの強み
+  let lead;
+  if (strongF.length >= 2) {
+    lead = `${strongF.map((f) => `<b>${escHtml(f.label)}(${f.grade})</b>`).join('・')}で、同じ${escHtml(s.sector)}の大型株を上回っています。`;
+  } else if (best) {
+    lead = `いちばんの強みは<b>${escHtml(best.label)}(${best.grade})</b>で、同じ${escHtml(s.sector)}の大型株の${QG_GRADE_TOP[best.grade] || '中ほど'}に入ります。`;
+  } else {
+    lead = '評価できるデータが足りませんでした。';
+  }
+  const rankText = s.sector_rank ? `総合点は${s.overall.toFixed(2)}点で、${escHtml(s.sector)}${s.sector_count}社の中で<b>${s.sector_rank}位</b>です。` : '';
+
+  // 強みの指標(成績の良い順に最大4つ)
+  const all = [];
+  QG_FACTOR_KEYS.forEach((k) => s.factors[k].metrics.forEach((m) => {
+    if (m.grade && QG_GRADE_TOP[m.grade] && m.value !== null) all.push({ ...m, factor: d.factors[k].label });
+  }));
+  all.sort((a, b) => gradeRank(a.grade) - gradeRank(b.grade));
+  const items = all.slice(0, 4).map((m) => {
+    const med = m.sector_median === null ? '' : `(セクターの中央値 ${fmtMetric(m.key, m.sector_median)})`;
+    let extra = '';
+    if (QG_CROSS_OK.includes(m.key)) {
+      const r = rankInList(stocks, s, m.key);
+      if (r && r.rank <= 3) extra = `。購入候補${r.count}銘柄の中でも<b>${r.rank}位</b>`;
+    }
+    return `<li><span class="qg-note-metric">${escHtml(m.label)}</span>${gradeHtml(m.grade)}
+      <span class="qg-note-val">${fmtMetric(m.key, m.value)}</span>${med} — セクター${QG_GRADE_TOP[m.grade]}${extra}</li>`;
+  }).join('');
+
+  // 注意点: いちばん成績の低い観点と、その中で最も低い指標
+  const worst = sortedF[sortedF.length - 1];
+  let caution = '';
+  if (worst && ['D', 'F'].includes(worst.grade[0])) {
+    const wm = s.factors[worst.key].metrics.filter((m) => m.grade && m.value !== null)
+      .sort((a, b) => gradeRank(b.grade) - gradeRank(a.grade))[0];
+    const detail = wm ? `(${escHtml(wm.label)} ${fmtMetric(wm.key, wm.value)}、中央値 ${fmtMetric(wm.key, wm.sector_median)})` : '';
+    caution = `<p class="qg-note-caution">注意点：${escHtml(worst.label)}は${worst.grade}${detail}。強みとあわせて確認したいポイントです。</p>`;
+  }
+
+  return `
+    <article class="qg-note" id="note-${escHtml(s.ticker)}">
+      <div class="qg-note-head">
+        <div><span class="qg-ticker">${escHtml(s.ticker)}</span> <span class="qg-note-name">${escHtml(s.name)}</span></div>
+        <div class="qg-note-badges">${factors.map((f) => `<span class="qg-note-badge">${escHtml(QG_SHORT_LABELS[f.key])}${gradeHtml(f.grade)}</span>`).join('')}</div>
+      </div>
+      <p class="qg-note-sub">${escHtml(s.sector)} ・ ${escHtml(s.industry || '—')} ・ 時価総額 ${fmtMarketCap(s.market_cap_usd)}</p>
+      <p>${lead}${rankText}</p>
+      ${items ? `<h4>ほかの銘柄と比べた強み</h4><ul class="qg-note-list">${items}</ul>` : ''}
+      ${caution}
+      <a class="qg-note-back" href="#qgTable">↑ 成績一覧に戻る</a>
+    </article>`;
+}
+
+function renderNotes() {
+  const stocks = qgState.data.stocks.slice().sort((a, b) => (b.overall || 0) - (a.overall || 0));
+  document.getElementById('qgNotes').innerHTML = stocks.map((s) => noteHtml(s, stocks)).join('');
+  document.getElementById('qgNotesIndex').innerHTML = stocks.map((s) =>
+    `<a class="gc-filter-btn" href="#note-${escHtml(s.ticker)}">${escHtml(s.ticker)}</a>`).join('');
+}
+
 function renderMethod() {
   const d = qgState.data;
   const peers = Object.entries(d.peer_counts).map(([k, v]) => `${k} ${v}社`).join('、');
@@ -231,6 +338,7 @@ function renderAll() {
   renderLegend();
   renderHead();
   renderBody();
+  renderNotes();
   renderMethod();
 }
 
@@ -240,6 +348,12 @@ async function loadDate(date) {
   qgState.open.clear();
   if (qgState.sector !== 'all' && !qgState.data.stocks.some((s) => s.sector === qgState.sector)) qgState.sector = 'all';
   renderAll();
+  // 解説へのリンク(#note-ティッカー)で開かれたときは、描いた後にその場所へ移る
+  if (location.hash.startsWith('#note-')) {
+    const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    // 文字や表の大きさが決まってから移る(すぐ動くと、読み込み後の位置の戻しで上に戻されることがある)
+    if (el) setTimeout(() => el.scrollIntoView(), 300);
+  }
 }
 
 async function initQuantGrades() {
