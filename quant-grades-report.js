@@ -224,7 +224,7 @@ function renderLegend() {
 // 銘柄ごとの「強み」の解説。成績のデータから自動で文章にする
 // ---------------------------------------------------------------------------
 const QG_GRADE_TOP = { 'A+': '上位8%', A: '上位15%', 'A-': '上位23%', 'B+': '上位31%' };
-// セクターをまたいで比べても意味が通りやすい指標だけ、19銘柄の中の順位を書く
+// セクターをまたいで比べても意味が通りやすい指標だけ、購入候補の中の順位を書く
 const QG_CROSS_OK = ['rev_growth', 'eps_growth', 'rev_growth_next', 'eps_growth_next',
   'ret_3m', 'ret_6m', 'ret_12m', 'vs_200d', 'eps_rev_30d', 'eps_rev_90d', 'rev_net_30d'];
 
@@ -329,7 +329,7 @@ function renderMethod() {
     <div><h3>${escHtml(d.factors[k].label)}</h3><ul>${d.factors[k].metrics.map((m) => `<li>${escHtml(m.label)}</li>`).join('')}</ul></div>`).join('');
   document.getElementById('qgMethodGrid').innerHTML = factorCards + `
     <div><h3>比べる相手</h3><p>${escHtml(d.universe)}のうち、同じセクターの会社。今回は${escHtml(peers)}。</p></div>
-    <div><h3>成績の付け方</h3><p>指標ごとにセクター内の順位(0〜100%)を出し、観点ごとに平均して、もう一度順位にします。指標が2つ未満しか取れない観点は評価しません。総合点 ＝ 1 ＋ 4 × 5つの観点の順位の平均。</p></div>`;
+    <div><h3>成績の付け方</h3><p>指標ごとにセクター内の順位(0〜100%)を出し、観点ごとに平均して、もう一度順位にします。指標が2つ未満しか取れない観点は評価しません。金融セクターでは、銀行・保険などで意味の薄い粗利率とEV/EBITDAは使いません。総合点 ＝ 1 ＋ 4 × 5つの観点の順位の平均。</p></div>`;
 }
 
 function renderAll() {

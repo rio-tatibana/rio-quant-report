@@ -1,13 +1,15 @@
 {
  "date": "20261220",
- "generated_at": "2026-12-20T21:25:02",
+ "generated_at": "2026-12-20T23:52:48",
  "universe": "時価総額200億ドル以上の米国上場株(2026-12-20時点、572社)",
  "peer_counts": {
+  "テクノロジー": 111,
   "一般消費財": 49,
   "生活必需品": 33,
   "素材": 25,
   "資本財": 83,
-  "通信サービス": 24
+  "通信サービス": 24,
+  "金融": 99
  },
  "factors": {
   "valuation": {
@@ -533,6 +535,213 @@
    }
   },
   {
+   "ticker": "TRV",
+   "code": "US.TRV",
+   "name": "トラベラーズ",
+   "sector": "金融",
+   "industry": "損害保険",
+   "market_cap_usd": 79314823615.94,
+   "price": 380.27,
+   "price_date": "2026-12-18",
+   "overall": 3.804,
+   "sector_rank": 5.0,
+   "sector_count": 98,
+   "revisions_up_30d": 49.0,
+   "revisions_down_30d": 2.0,
+   "factors": {
+    "valuation": {
+     "score": 0.8247,
+     "grade": "A-",
+     "metrics": [
+      {
+       "key": "forward_pe",
+       "label": "予想PER",
+       "value": 12.1999,
+       "sector_median": 11.6988,
+       "grade": "C",
+       "lower_is_better": true
+      },
+      {
+       "key": "peg",
+       "label": "PEG(予想PER÷来期の利益成長率)",
+       "value": null,
+       "sector_median": 1.0782,
+       "grade": null,
+       "lower_is_better": true
+      },
+      {
+       "key": "ev_ebitda",
+       "label": "EV/EBITDA",
+       "value": null,
+       "sector_median": null,
+       "grade": null,
+       "lower_is_better": true
+      },
+      {
+       "key": "ps",
+       "label": "売上高倍率(PSR)",
+       "value": 1.5931,
+       "sector_median": 2.7936,
+       "grade": "B+",
+       "lower_is_better": true
+      },
+      {
+       "key": "p_fcf",
+       "label": "株価FCF倍率",
+       "value": 4.9264,
+       "sector_median": 12.8362,
+       "grade": "A+",
+       "lower_is_better": true
+      }
+     ]
+    },
+    "growth": {
+     "score": 0.0918,
+     "grade": "D-",
+     "metrics": [
+      {
+       "key": "rev_growth",
+       "label": "売上成長率(前年同期比)",
+       "value": -0.005,
+       "sector_median": 0.081,
+       "grade": "D-",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_growth",
+       "label": "利益成長率(前年同期比)",
+       "value": 0.097,
+       "sector_median": 0.143,
+       "grade": "C",
+       "lower_is_better": false
+      },
+      {
+       "key": "rev_growth_next",
+       "label": "来期の売上成長予想",
+       "value": 0.019,
+       "sector_median": 0.0559,
+       "grade": "D-",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_growth_next",
+       "label": "来期の利益成長予想",
+       "value": -0.1547,
+       "sector_median": 0.1043,
+       "grade": "F",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "profitability": {
+     "score": 0.7653,
+     "grade": "B+",
+     "metrics": [
+      {
+       "key": "gross_margin",
+       "label": "粗利率",
+       "value": null,
+       "sector_median": null,
+       "grade": null,
+       "lower_is_better": false
+      },
+      {
+       "key": "op_margin",
+       "label": "営業利益率",
+       "value": 0.2212,
+       "sector_median": 0.3531,
+       "grade": "D",
+       "lower_is_better": false
+      },
+      {
+       "key": "roa",
+       "label": "ROA(総資産利益率)",
+       "value": 0.0473,
+       "sector_median": 0.0152,
+       "grade": "A-",
+       "lower_is_better": false
+      },
+      {
+       "key": "fcf_margin",
+       "label": "FCFマージン",
+       "value": 0.3234,
+       "sector_median": 0.1813,
+       "grade": "A-",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "momentum": {
+     "score": 0.9082,
+     "grade": "A",
+     "metrics": [
+      {
+       "key": "ret_3m",
+       "label": "3か月の値動き",
+       "value": 0.0182,
+       "sector_median": -0.0943,
+       "grade": "B+",
+       "lower_is_better": false
+      },
+      {
+       "key": "ret_6m",
+       "label": "6か月の値動き",
+       "value": 0.2435,
+       "sector_median": -0.0652,
+       "grade": "A",
+       "lower_is_better": false
+      },
+      {
+       "key": "ret_12m",
+       "label": "12か月の値動き",
+       "value": 0.3136,
+       "sector_median": -0.0029,
+       "grade": "A+",
+       "lower_is_better": false
+      },
+      {
+       "key": "vs_200d",
+       "label": "200日線からの乖離",
+       "value": 0.1016,
+       "sector_median": -0.0541,
+       "grade": "A",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "revisions": {
+     "score": 0.9149,
+     "grade": "A",
+     "metrics": [
+      {
+       "key": "eps_rev_30d",
+       "label": "今期・来期EPS予想の変化(30日)",
+       "value": 0.002,
+       "sector_median": -0.0005,
+       "grade": "A-",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_rev_90d",
+       "label": "今期・来期EPS予想の変化(90日)",
+       "value": 0.055,
+       "sector_median": 0.0042,
+       "grade": "A",
+       "lower_is_better": false
+      },
+      {
+       "key": "rev_net_30d",
+       "label": "上方修正の割合(30日)",
+       "value": 0.9216,
+       "sector_median": -0.0476,
+       "grade": "A",
+       "lower_is_better": false
+      }
+     ]
+    }
+   }
+  },
+  {
    "ticker": "MAR",
    "code": "US.MAR",
    "name": "マリオット・インターナショナル",
@@ -733,6 +942,213 @@
        "value": 1.0,
        "sector_median": 0.1667,
        "grade": "A+",
+       "lower_is_better": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "NDAQ",
+   "code": "US.NDAQ",
+   "name": "ナスダック",
+   "sector": "金融",
+   "industry": "財務データ・証券取引所",
+   "market_cap_usd": 62300118427.26,
+   "price": 112.26,
+   "price_date": "2026-12-18",
+   "overall": 3.7555,
+   "sector_rank": 7.0,
+   "sector_count": 98,
+   "revisions_up_30d": 27.0,
+   "revisions_down_30d": 4.0,
+   "factors": {
+    "valuation": {
+     "score": 0.0825,
+     "grade": "D-",
+     "metrics": [
+      {
+       "key": "forward_pe",
+       "label": "予想PER",
+       "value": 23.7271,
+       "sector_median": 11.6988,
+       "grade": "D-",
+       "lower_is_better": true
+      },
+      {
+       "key": "peg",
+       "label": "PEG(予想PER÷来期の利益成長率)",
+       "value": 1.6756,
+       "sector_median": 1.0782,
+       "grade": "D+",
+       "lower_is_better": true
+      },
+      {
+       "key": "ev_ebitda",
+       "label": "EV/EBITDA",
+       "value": null,
+       "sector_median": null,
+       "grade": null,
+       "lower_is_better": true
+      },
+      {
+       "key": "ps",
+       "label": "売上高倍率(PSR)",
+       "value": 10.7786,
+       "sector_median": 2.7936,
+       "grade": "D-",
+       "lower_is_better": true
+      },
+      {
+       "key": "p_fcf",
+       "label": "株価FCF倍率",
+       "value": 30.9048,
+       "sector_median": 12.8362,
+       "grade": "D+",
+       "lower_is_better": true
+      }
+     ]
+    },
+    "growth": {
+     "score": 0.8265,
+     "grade": "A-",
+     "metrics": [
+      {
+       "key": "rev_growth",
+       "label": "売上成長率(前年同期比)",
+       "value": 0.126,
+       "sector_median": 0.081,
+       "grade": "B+",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_growth",
+       "label": "利益成長率(前年同期比)",
+       "value": 0.315,
+       "sector_median": 0.143,
+       "grade": "B+",
+       "lower_is_better": false
+      },
+      {
+       "key": "rev_growth_next",
+       "label": "来期の売上成長予想",
+       "value": 0.0864,
+       "sector_median": 0.0559,
+       "grade": "B+",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_growth_next",
+       "label": "来期の利益成長予想",
+       "value": 0.1416,
+       "sector_median": 0.1043,
+       "grade": "B+",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "profitability": {
+     "score": 0.9388,
+     "grade": "A+",
+     "metrics": [
+      {
+       "key": "gross_margin",
+       "label": "粗利率",
+       "value": null,
+       "sector_median": null,
+       "grade": null,
+       "lower_is_better": false
+      },
+      {
+       "key": "op_margin",
+       "label": "営業利益率",
+       "value": 0.4896,
+       "sector_median": 0.3531,
+       "grade": "A-",
+       "lower_is_better": false
+      },
+      {
+       "key": "roa",
+       "label": "ROA(総資産利益率)",
+       "value": 0.0609,
+       "sector_median": 0.0152,
+       "grade": "A",
+       "lower_is_better": false
+      },
+      {
+       "key": "fcf_margin",
+       "label": "FCFマージン",
+       "value": 0.3488,
+       "sector_median": 0.1813,
+       "grade": "A-",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "momentum": {
+     "score": 0.9796,
+     "grade": "A+",
+     "metrics": [
+      {
+       "key": "ret_3m",
+       "label": "3か月の値動き",
+       "value": 0.2035,
+       "sector_median": -0.0943,
+       "grade": "A+",
+       "lower_is_better": false
+      },
+      {
+       "key": "ret_6m",
+       "label": "6か月の値動き",
+       "value": 0.3735,
+       "sector_median": -0.0652,
+       "grade": "A+",
+       "lower_is_better": false
+      },
+      {
+       "key": "ret_12m",
+       "label": "12か月の値動き",
+       "value": 0.2007,
+       "sector_median": -0.0029,
+       "grade": "A",
+       "lower_is_better": false
+      },
+      {
+       "key": "vs_200d",
+       "label": "200日線からの乖離",
+       "value": 0.2015,
+       "sector_median": -0.0541,
+       "grade": "A+",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "revisions": {
+     "score": 0.617,
+     "grade": "B-",
+     "metrics": [
+      {
+       "key": "eps_rev_30d",
+       "label": "今期・来期EPS予想の変化(30日)",
+       "value": -0.0017,
+       "sector_median": -0.0005,
+       "grade": "C",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_rev_90d",
+       "label": "今期・来期EPS予想の変化(90日)",
+       "value": 0.0067,
+       "sector_median": 0.0042,
+       "grade": "B-",
+       "lower_is_better": false
+      },
+      {
+       "key": "rev_net_30d",
+       "label": "上方修正の割合(30日)",
+       "value": 0.7419,
+       "sector_median": -0.0476,
+       "grade": "A-",
        "lower_is_better": false
       }
      ]
@@ -2182,6 +2598,213 @@
        "value": 0.8286,
        "sector_median": 0.4286,
        "grade": "B+",
+       "lower_is_better": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "DRI",
+   "code": "US.DRI",
+   "name": "ダーデン・レストランツ",
+   "sector": "一般消費財",
+   "industry": "外食",
+   "market_cap_usd": 27761952872.88,
+   "price": 245.37,
+   "price_date": "2026-12-18",
+   "overall": 3.45,
+   "sector_rank": 14.0,
+   "sector_count": 49,
+   "revisions_up_30d": 7.0,
+   "revisions_down_30d": 1.0,
+   "factors": {
+    "valuation": {
+     "score": 0.5625,
+     "grade": "B-",
+     "metrics": [
+      {
+       "key": "forward_pe",
+       "label": "予想PER",
+       "value": 19.734,
+       "sector_median": 19.5863,
+       "grade": "C+",
+       "lower_is_better": true
+      },
+      {
+       "key": "peg",
+       "label": "PEG(予想PER÷来期の利益成長率)",
+       "value": 1.8391,
+       "sector_median": 1.753,
+       "grade": "C",
+       "lower_is_better": true
+      },
+      {
+       "key": "ev_ebitda",
+       "label": "EV/EBITDA",
+       "value": 16.606,
+       "sector_median": 15.303,
+       "grade": "C+",
+       "lower_is_better": true
+      },
+      {
+       "key": "ps",
+       "label": "売上高倍率(PSR)",
+       "value": 2.0486,
+       "sector_median": 2.424,
+       "grade": "B-",
+       "lower_is_better": true
+      },
+      {
+       "key": "p_fcf",
+       "label": "株価FCF倍率",
+       "value": 22.8177,
+       "sector_median": 28.0766,
+       "grade": "B+",
+       "lower_is_better": true
+      }
+     ]
+    },
+    "growth": {
+     "score": 0.4375,
+     "grade": "C",
+     "metrics": [
+      {
+       "key": "rev_growth",
+       "label": "売上成長率(前年同期比)",
+       "value": 0.06,
+       "sector_median": 0.075,
+       "grade": "C",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_growth",
+       "label": "利益成長率(前年同期比)",
+       "value": 0.088,
+       "sector_median": 0.114,
+       "grade": "C+",
+       "lower_is_better": false
+      },
+      {
+       "key": "rev_growth_next",
+       "label": "来期の売上成長予想",
+       "value": 0.0638,
+       "sector_median": 0.063,
+       "grade": "C+",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_growth_next",
+       "label": "来期の利益成長予想",
+       "value": 0.1073,
+       "sector_median": 0.1186,
+       "grade": "C",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "profitability": {
+     "score": 0.3333,
+     "grade": "C-",
+     "metrics": [
+      {
+       "key": "gross_margin",
+       "label": "粗利率",
+       "value": 0.2172,
+       "sector_median": 0.447,
+       "grade": "D",
+       "lower_is_better": false
+      },
+      {
+       "key": "op_margin",
+       "label": "営業利益率",
+       "value": 0.1192,
+       "sector_median": 0.1472,
+       "grade": "C-",
+       "lower_is_better": false
+      },
+      {
+       "key": "roa",
+       "label": "ROA(総資産利益率)",
+       "value": 0.077,
+       "sector_median": 0.0858,
+       "grade": "C-",
+       "lower_is_better": false
+      },
+      {
+       "key": "fcf_margin",
+       "label": "FCFマージン",
+       "value": 0.0898,
+       "sector_median": 0.0724,
+       "grade": "B-",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "momentum": {
+     "score": 0.9792,
+     "grade": "A+",
+     "metrics": [
+      {
+       "key": "ret_3m",
+       "label": "3か月の値動き",
+       "value": 0.182,
+       "sector_median": 0.0688,
+       "grade": "A-",
+       "lower_is_better": false
+      },
+      {
+       "key": "ret_6m",
+       "label": "6か月の値動き",
+       "value": 0.1683,
+       "sector_median": 0.0028,
+       "grade": "A",
+       "lower_is_better": false
+      },
+      {
+       "key": "ret_12m",
+       "label": "12か月の値動き",
+       "value": 0.3125,
+       "sector_median": -0.0376,
+       "grade": "A",
+       "lower_is_better": false
+      },
+      {
+       "key": "vs_200d",
+       "label": "200日線からの乖離",
+       "value": 0.1811,
+       "sector_median": 0.0326,
+       "grade": "A+",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "revisions": {
+     "score": 0.75,
+     "grade": "B+",
+     "metrics": [
+      {
+       "key": "eps_rev_30d",
+       "label": "今期・来期EPS予想の変化(30日)",
+       "value": 0.0036,
+       "sector_median": 0.0002,
+       "grade": "A-",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_rev_90d",
+       "label": "今期・来期EPS予想の変化(90日)",
+       "value": 0.0033,
+       "sector_median": -0.0004,
+       "grade": "B-",
+       "lower_is_better": false
+      },
+      {
+       "key": "rev_net_30d",
+       "label": "上方修正の割合(30日)",
+       "value": 0.75,
+       "sector_median": 0.1667,
+       "grade": "A-",
        "lower_is_better": false
       }
      ]
@@ -4045,6 +4668,213 @@
        "value": 0.0,
        "sector_median": 0.0909,
        "grade": "C",
+       "lower_is_better": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "ticker": "SHOP",
+   "code": "US.SHOP",
+   "name": "ショッピファイ",
+   "sector": "テクノロジー",
+   "industry": "ソフトウェア-アプリケーション",
+   "market_cap_usd": 213189562774.23,
+   "price": 165.71,
+   "price_date": "2026-12-18",
+   "overall": 2.7803,
+   "sector_rank": 77.0,
+   "sector_count": 111,
+   "revisions_up_30d": 10.0,
+   "revisions_down_30d": 7.0,
+   "factors": {
+    "valuation": {
+     "score": 0.0826,
+     "grade": "D-",
+     "metrics": [
+      {
+       "key": "forward_pe",
+       "label": "予想PER",
+       "value": 67.2014,
+       "sector_median": 18.5478,
+       "grade": "D-",
+       "lower_is_better": true
+      },
+      {
+       "key": "peg",
+       "label": "PEG(予想PER÷来期の利益成長率)",
+       "value": 2.2757,
+       "sector_median": 0.9225,
+       "grade": "D",
+       "lower_is_better": true
+      },
+      {
+       "key": "ev_ebitda",
+       "label": "EV/EBITDA",
+       "value": 80.622,
+       "sector_median": 21.035,
+       "grade": "D",
+       "lower_is_better": true
+      },
+      {
+       "key": "ps",
+       "label": "売上高倍率(PSR)",
+       "value": 15.0483,
+       "sector_median": 6.4296,
+       "grade": "D",
+       "lower_is_better": true
+      },
+      {
+       "key": "p_fcf",
+       "label": "株価FCF倍率",
+       "value": 129.9144,
+       "sector_median": 43.3357,
+       "grade": "D-",
+       "lower_is_better": true
+      }
+     ]
+    },
+    "growth": {
+     "score": 0.6909,
+     "grade": "B+",
+     "metrics": [
+      {
+       "key": "rev_growth",
+       "label": "売上成長率(前年同期比)",
+       "value": 0.316,
+       "sector_median": 0.245,
+       "grade": "B-",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_growth",
+       "label": "利益成長率(前年同期比)",
+       "value": 0.795,
+       "sector_median": 0.433,
+       "grade": "B",
+       "lower_is_better": false
+      },
+      {
+       "key": "rev_growth_next",
+       "label": "来期の売上成長予想",
+       "value": 0.2661,
+       "sector_median": 0.1518,
+       "grade": "B+",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_growth_next",
+       "label": "来期の利益成長予想",
+       "value": 0.2953,
+       "sector_median": 0.2109,
+       "grade": "B",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "profitability": {
+     "score": 0.3853,
+     "grade": "C",
+     "metrics": [
+      {
+       "key": "gross_margin",
+       "label": "粗利率",
+       "value": 0.4749,
+       "sector_median": 0.5978,
+       "grade": "D+",
+       "lower_is_better": false
+      },
+      {
+       "key": "op_margin",
+       "label": "営業利益率",
+       "value": 0.1807,
+       "sector_median": 0.2037,
+       "grade": "C",
+       "lower_is_better": false
+      },
+      {
+       "key": "roa",
+       "label": "ROA(総資産利益率)",
+       "value": 0.1077,
+       "sector_median": 0.0707,
+       "grade": "B",
+       "lower_is_better": false
+      },
+      {
+       "key": "fcf_margin",
+       "label": "FCFマージン",
+       "value": 0.1158,
+       "sector_median": 0.1777,
+       "grade": "D+",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "momentum": {
+     "score": 0.8302,
+     "grade": "A-",
+     "metrics": [
+      {
+       "key": "ret_3m",
+       "label": "3か月の値動き",
+       "value": 0.2896,
+       "sector_median": -0.0147,
+       "grade": "A+",
+       "lower_is_better": false
+      },
+      {
+       "key": "ret_6m",
+       "label": "6か月の値動き",
+       "value": 0.5224,
+       "sector_median": -0.038,
+       "grade": "A",
+       "lower_is_better": false
+      },
+      {
+       "key": "ret_12m",
+       "label": "12か月の値動き",
+       "value": -0.0065,
+       "sector_median": 0.2913,
+       "grade": "D+",
+       "lower_is_better": false
+      },
+      {
+       "key": "vs_200d",
+       "label": "200日線からの乖離",
+       "value": 0.2433,
+       "sector_median": 0.0094,
+       "grade": "A-",
+       "lower_is_better": false
+      }
+     ]
+    },
+    "revisions": {
+     "score": 0.2364,
+     "grade": "D+",
+     "metrics": [
+      {
+       "key": "eps_rev_30d",
+       "label": "今期・来期EPS予想の変化(30日)",
+       "value": 0.0007,
+       "sector_median": 0.0009,
+       "grade": "C",
+       "lower_is_better": false
+      },
+      {
+       "key": "eps_rev_90d",
+       "label": "今期・来期EPS予想の変化(90日)",
+       "value": 0.0014,
+       "sector_median": 0.0364,
+       "grade": "D",
+       "lower_is_better": false
+      },
+      {
+       "key": "rev_net_30d",
+       "label": "上方修正の割合(30日)",
+       "value": 0.1765,
+       "sector_median": 0.6667,
+       "grade": "D+",
        "lower_is_better": false
       }
      ]
