@@ -43,6 +43,20 @@ CATEGORIES = [
     ("Volatility", "値動きの荒さ", "株・金利・為替などの揺れの大きさ"),
 ]
 
+# 過去に米国株（S&P500）が最高値から10%以上下がった主な場面。
+# (名前, 株価が最高値だった日, 株価が底を打った日, 下落率)
+# 株価の日付と下落率の出典: https://historyofmarket.com/sp500/corrections/
+SHOCKS = [
+    ("ITバブル崩壊", "2000-03-24", "2002-10-09", -49),
+    ("リーマン・ショック", "2007-10-09", "2009-03-09", -57),
+    ("チャイナ・ショックと原油安", "2015-05-21", "2016-02-11", -14),
+    ("2018年末の急落", "2018-09-20", "2018-12-24", -20),
+    ("コロナ・ショック", "2020-02-19", "2020-03-23", -34),
+    ("物価高と利上げ", "2022-01-03", "2022-10-12", -25),
+    ("トランプ関税", "2025-02-19", "2025-04-08", -19),
+    ("2026年秋の下落", "2026-10-06", "2026-12-15", -12),
+]
+
 
 def read_text(argv):
     if len(argv) > 1:
@@ -89,6 +103,31 @@ def value_on_or_before(rows, day):
     return None
 
 
+def build_shocks(rows):
+    """各場面の、下落中の最高値と、株価が底を打った日の値を取り出す"""
+    out = []
+    for name, start, bottom, fall in SHOCKS:
+        a, b = datetime.date.fromisoformat(start), datetime.date.fromisoformat(bottom)
+        span = [r for r in rows if a <= r["date"] <= b]
+        at_bottom = value_on_or_before(rows, b)
+        if not span or not at_bottom or rows[-1]["date"] < b:
+            continue
+        top = max(span, key=lambda r: r["total"])
+        out.append({
+            "name": name, "fall_pct": fall, "bottom_date": bottom,
+            "bottom_value": round(at_bottom["total"], 2),
+            "max_date": top["date"].isoformat(), "max_value": round(top["total"], 2),
+        })
+    return out
+
+
+def share_by_zone(rows):
+    """2000年からの全営業日のうち、4つの区分にいた日の割合(%)"""
+    edges = [-math.inf, 0, 2, 5, math.inf]  # script.js の STRESS_ZONES と同じ区切り
+    return [round(100 * sum(lo <= r["total"] < hi for r in rows) / len(rows))
+            for lo, hi in zip(edges, edges[1:])]
+
+
 def build(rows):
     last = rows[-1]
     day = last["date"]
@@ -108,6 +147,8 @@ def build(rows):
             {"key": k, "label": lb, "note": note, "value": round(last["parts"][k], 2)}
             for k, lb, note in CATEGORIES
         ],
+        "shocks": build_shocks(rows),
+        "zone_share_pct": share_by_zone(rows),
         "source_name": "米財務省 金融調査局（OFR）「OFR Financial Stress Index」",
         "source_url": SOURCE_PAGE,
     }

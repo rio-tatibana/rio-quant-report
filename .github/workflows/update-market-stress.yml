@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Fetch the index
-        run: python scripts/_probe.py
+        run: python scripts/fetch_market_stress.py
       - name: Save only when the data changed
         run: |
           git add data/market_stress.json

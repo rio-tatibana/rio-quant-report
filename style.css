@@ -263,11 +263,35 @@ a{color:inherit}
 .meter i.fear{background:var(--blue-500)}
 .meter i.neutral{background:var(--amber-500)}
 .meter i.greed{background:var(--red-500)}
-/* 金融ストレス指数：不安が強い=赤 / ほぼ平均=黄 / 落ち着き=緑 */
-.stress-high{color:var(--red-600)}
-.stress-mid{color:var(--amber-600)}
-.stress-low{color:var(--green-600)}
-#stressPanel .fng-score .val{font-size:36px}
+/* 金融ストレス指数：落ち着き=緑 → 不安=黄 → ショック=橙 → 危機=赤 */
+.stress-z1{color:var(--green-600)}
+.stress-z2{color:var(--amber-600)}
+.stress-z3{color:#c65d14}
+.stress-z4{color:var(--red-600)}
+.stress-dial{flex-shrink:0;width:250px;text-align:center}
+.stress-dial b{display:block;font:700 34px/1.1 var(--font-mono)}
+.stress-gauge{display:block;width:100%}
+.stress-ticks text{font:600 13px var(--font-sans);fill:var(--text-tertiary)}
+.stress-needle{fill:var(--text-primary)}
+.stress-guide{display:grid;grid-template-columns:1fr 1.25fr;gap:15px;margin-bottom:15px}
+.stress-guide>.card{min-width:0}
+.stress-guide h3{font:var(--text-h3);margin:0 0 12px}
+.stress-zones{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.stress-zones li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 12px;border:1px solid var(--border-subtle);border-radius:var(--radius-md)}
+.stress-zones li.now{border:2px solid var(--text-primary)}
+.stress-zones li>b{font:700 15px/1.5 var(--font-sans)}
+.stress-zones strong{font:700 14px/1.6 var(--font-sans)}
+.stress-zones em{font:700 11px/1 var(--font-sans);background:var(--navy-900);color:var(--white);border-radius:999px;padding:4px 8px;margin-left:8px;white-space:nowrap}
+.stress-zones p{font:var(--text-body-sm);color:var(--text-secondary);margin:2px 0}
+.stress-zones small,.stress-table small{font:var(--text-caption);color:var(--text-tertiary)}
+.stress-table small{display:block}
+table.stress-table th,table.stress-table td{padding:8px 10px}
+table.stress-table td[class*="stress-z"]{font-size:15px}
+table.stress-table .stress-z1{color:var(--green-600)}
+table.stress-table .stress-z2{color:var(--amber-600)}
+table.stress-table .stress-z3{color:#c65d14}
+table.stress-table .stress-z4{color:var(--red-600)}
+@media (max-width:1100px){.stress-guide{grid-template-columns:1fr}}
 .stress-grid{grid-template-columns:repeat(5,1fr)}
 @media (max-width:1000px){.stress-grid{grid-template-columns:1fr 1fr}}
 /* 総合パネル */
