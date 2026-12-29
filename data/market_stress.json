@@ -55,6 +55,78 @@
       "value": -0.71
     }
   ],
+  "shocks": [
+    {
+      "name": "ITバブル崩壊",
+      "fall_pct": -49,
+      "bottom_date": "2002-10-09",
+      "bottom_value": 7.73,
+      "max_date": "2002-10-09",
+      "max_value": 7.73
+    },
+    {
+      "name": "リーマン・ショック",
+      "fall_pct": -57,
+      "bottom_date": "2009-03-09",
+      "bottom_value": 15.73,
+      "max_date": "2008-10-10",
+      "max_value": 29.32
+    },
+    {
+      "name": "チャイナ・ショックと原油安",
+      "fall_pct": -14,
+      "bottom_date": "2016-02-11",
+      "bottom_value": 3.71,
+      "max_date": "2016-02-11",
+      "max_value": 3.71
+    },
+    {
+      "name": "2018年末の急落",
+      "fall_pct": -20,
+      "bottom_date": "2018-12-24",
+      "bottom_value": 0.47,
+      "max_date": "2018-12-24",
+      "max_value": 0.47
+    },
+    {
+      "name": "コロナ・ショック",
+      "fall_pct": -34,
+      "bottom_date": "2020-03-23",
+      "bottom_value": 10.05,
+      "max_date": "2020-03-19",
+      "max_value": 10.27
+    },
+    {
+      "name": "物価高と利上げ",
+      "fall_pct": -25,
+      "bottom_date": "2022-10-12",
+      "bottom_value": 3.42,
+      "max_date": "2022-09-29",
+      "max_value": 3.47
+    },
+    {
+      "name": "トランプ関税",
+      "fall_pct": -19,
+      "bottom_date": "2025-04-08",
+      "bottom_value": 2.15,
+      "max_date": "2025-04-07",
+      "max_value": 2.74
+    },
+    {
+      "name": "2026年秋の下落",
+      "fall_pct": -12,
+      "bottom_date": "2026-12-15",
+      "bottom_value": -1.32,
+      "max_date": "2026-11-20",
+      "max_value": -0.45
+    }
+  ],
+  "zone_share_pct": [
+    63,
+    14,
+    14,
+    8
+  ],
   "source_name": "米財務省 金融調査局（OFR）「OFR Financial Stress Index」",
   "source_url": "https://www.financialresearch.gov/financial-stress-index/"
 }

@@ -132,11 +132,39 @@ document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click
 // ===== 米政府の金融ストレス指数（市場シグナル） =====
 // データは scripts/fetch_market_stress.py が作る data/market_stress.json
 
-// 0が平均。±0.5の範囲を「ほぼ平均」とするのは、このサイト独自の目安
-function stressBand(value) {
-  if (value > 0.5) return { cls: 'stress-high', text: '平均より不安が強い' };
-  if (value < -0.5) return { cls: 'stress-low', text: '平均より落ち着いている' };
-  return { cls: 'stress-mid', text: 'ほぼ平均' };
+// 4つの区分。区切りの 0・2・5 は、過去の下落時の値をもとに決めた、このサイト独自の目安。
+// 変えるときは scripts/fetch_market_stress.py の share_by_zone も同じ値にする
+const STRESS_ZONES = [
+  { from: -6, to: 0, cls: 'stress-z1', range: '0未満', name: '落ち着いている', hint: '買い時の合図は出ていません。ふだんの状態です。' },
+  { from: 0, to: 2, cls: 'stress-z2', range: '0〜2', name: '不安が出てきた', hint: '買いたい株の候補を見直し始める目安です。' },
+  { from: 2, to: 5, cls: 'stress-z3', range: '2〜5', name: 'ショック級', hint: '何回かに分けて買うことを考え始める目安です。' },
+  { from: 5, to: 15, cls: 'stress-z4', range: '5以上', name: '大きな危機', hint: '大底もこの範囲で出ています。ただし、下落が1年以上続いた例もあります。' },
+];
+
+function stressZone(value) {
+  let i = STRESS_ZONES.length - 1;
+  while (i > 0 && value < STRESS_ZONES[i].from) i -= 1;
+  return i;
+}
+
+// 半円の目盛り。4つの区分を同じ幅で並べ、針は区分の中の位置に合わせる
+function stressGauge(value) {
+  const i = stressZone(value);
+  const z = STRESS_ZONES[i];
+  const inZone = Math.max(0, Math.min(1, (value - z.from) / (z.to - z.from)));
+  const angle = (i + inZone) * 45;
+  const point = (deg) => {
+    const t = (deg * Math.PI) / 180;
+    return `${(150 - 110 * Math.cos(t)).toFixed(1)} ${(150 - 110 * Math.sin(t)).toFixed(1)}`;
+  };
+  const arcs = STRESS_ZONES.map((zone, n) => `<path class="${zone.cls}" stroke="currentColor" d="M${point(45 * n)}A110 110 0 0 1 ${point(45 * n + 44)}"/>`).join('');
+  return `
+    <svg class="stress-gauge" viewBox="0 0 300 172" role="img" aria-label="金融ストレス指数 ${signed(value)}、${z.name}">
+      <g fill="none" stroke-width="26">${arcs}</g>
+      <g class="stress-ticks" text-anchor="middle"><text x="53" y="57">0</text><text x="150" y="20">2</text><text x="247" y="57">5</text></g>
+      <path class="stress-needle" d="M150 145L62 150L150 155Z" transform="rotate(${angle.toFixed(1)} 150 150)"/>
+      <circle class="stress-needle" cx="150" cy="150" r="8"/>
+    </svg>`;
 }
 
 function signed(value) {
@@ -153,24 +181,27 @@ function renderMarketStress(data) {
   const panel = document.getElementById('stressPanel');
   const grid = document.getElementById('stressSignals');
   if (!panel || !grid) return;
-  const band = stressBand(data.value);
+  const now = stressZone(data.value);
+  const zone = STRESS_ZONES[now];
 
   panel.innerHTML = `
     <div class="fng-main">
-      <div class="fng-score ${band.cls}">
-        <span class="val">${signed(data.value)}</span>
-        <span class="max">0が平均</span>
+      <div class="stress-dial">
+        ${stressGauge(data.value)}
+        <b class="${zone.cls}">${signed(data.value)}</b>
       </div>
       <div class="fng-summary">
-        <span class="fng-rating ${band.cls}">${band.text}</span>
-        <p>米財務省の調査部門（OFR）が33種類の市場データから計算する、金融市場の不安の強さです。プラスが大きいほど不安が強く、マイナスが大きいほど落ち着いています。</p>
+        <span class="fng-rating ${zone.cls}">${zone.name}</span>
+        <p>米財務省の調査部門（OFR）が33種類の市場データから計算する、金融市場の不安の強さです。0が平均で、大きいほど不安が強いことを表します。</p>
         <div class="fng-history">
-          ${data.history.map((h) => `<div><span>${h.label}</span><b class="${stressBand(h.value).cls}">${signed(h.value)}</b></div>`).join('')}
+          ${data.history.map((h) => `<div><span>${h.label}</span><b class="${STRESS_ZONES[stressZone(h.value)].cls}">${signed(h.value)}</b></div>`).join('')}
         </div>
         <small class="fng-asof">${stressDate(data.as_of)}の数字（公式の公開は2営業日遅れ）</small>
       </div>
     </div>
   `;
+
+  renderStressGuide(data, now);
 
   grid.innerHTML = data.categories.map((c) => `
     <div class="signal">
@@ -179,6 +210,37 @@ function renderMarketStress(data) {
       <small>${c.note}</small>
     </div>
   `).join('');
+}
+
+// 買い時を考える目安と、過去のショック時の数値
+function renderStressGuide(data, now) {
+  const box = document.getElementById('stressGuide');
+  if (!box || !data.shocks) return;
+  box.innerHTML = `
+    <div class="card">
+      <h3>買い時を考える目安</h3>
+      <ol class="stress-zones">
+        ${STRESS_ZONES.map((z, i) => `
+          <li class="${i === now ? 'now' : ''}">
+            <b class="${z.cls}">${z.range}</b>
+            <div><strong>${z.name}${i === now ? '<em>いまはここ</em>' : ''}</strong><p>${z.hint}</p><small>2000年からの営業日の${data.zone_share_pct[i]}%</small></div>
+          </li>`).join('')}
+      </ol>
+    </div>
+    <div class="card">
+      <h3>過去のショック時の数値</h3>
+      <div class="table-wrap"><table class="data stress-table">
+        <thead><tr><th>場面</th><th>米国株の下落</th><th>株価の底の日の値</th><th>下落中の最大</th></tr></thead>
+        <tbody>
+          ${data.shocks.map((k) => `<tr>
+            <td>${k.name}<small>底は${stressDate(k.bottom_date)}</small></td>
+            <td class="num">−${Math.abs(k.fall_pct)}%</td>
+            <td class="num ${STRESS_ZONES[stressZone(k.bottom_value)].cls}"><b>${signed(k.bottom_value)}</b></td>
+            <td class="num">${signed(k.max_value)}<small>${stressDate(k.max_date)}</small></td>
+          </tr>`).join('')}
+        </tbody>
+      </table></div>
+    </div>`;
 }
 
 async function loadMarketStress() {
