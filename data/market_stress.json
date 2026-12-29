@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-12-24",
+  "value": -2.32,
+  "history": [
+    {
+      "label": "前の営業日",
+      "date": "2026-12-23",
+      "value": -2.25
+    },
+    {
+      "label": "1週間前",
+      "date": "2026-12-17",
+      "value": -1.75
+    },
+    {
+      "label": "1か月前",
+      "date": "2026-11-24",
+      "value": -1.14
+    },
+    {
+      "label": "1年前",
+      "date": "2025-12-24",
+      "value": -2.81
+    }
+  ],
+  "categories": [
+    {
+      "key": "Credit",
+      "label": "社債の不安",
+      "note": "会社の借金の返済に対する心配",
+      "value": -0.78
+    },
+    {
+      "key": "Equity valuation",
+      "label": "株価の水準",
+      "note": "株の割高・割安から見た不安",
+      "value": -0.38
+    },
+    {
+      "key": "Funding",
+      "label": "資金調達の厳しさ",
+      "note": "銀行などが資金を集めにくいほど上がる",
+      "value": -0.15
+    },
+    {
+      "key": "Safe assets",
+      "label": "安全な資産への避難",
+      "note": "国債などへ資金が逃げるほど上がる",
+      "value": -0.31
+    },
+    {
+      "key": "Volatility",
+      "label": "値動きの荒さ",
+      "note": "株・金利・為替などの揺れの大きさ",
+      "value": -0.71
+    }
+  ],
+  "source_name": "米財務省 金融調査局（OFR）「OFR Financial Stress Index」",
+  "source_url": "https://www.financialresearch.gov/financial-stress-index/"
+}
