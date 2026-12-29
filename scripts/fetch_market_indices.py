@@ -12,12 +12,12 @@ Yahoo Finance(非公式のチャートAPI)から主要指数の値を取得し�
 注意:
   Yahoo Financeは公式に公開されたAPIではなく、サイトが内部的に使っている
   エンドポイントから取得しています。そのため、サイト側の都合で予告なく
-  使えなくなる可能性があります。個別の指標が取得できなかった場合、
-  既存の data/market_indices.json にあればその値をそのまま残します
-  (サイトは前回の値を表示し続けます)。
+  使えなくなる可能性があります。1つでも取得できない指標があった場合は、
+  data/market_indices.json を書き換えずに終了します
+  (サイトは前回の値と、前回の日付を表示し続けます)。
 
 このスクリプトは git操作(add/commit/push)を一切行いません。
-生成物を確認してから、手動でコミット・pushしてください。
+保存と公開は .github/workflows/update-market-data.yml が自動で行います。
 """
 import datetime
 import json
@@ -95,29 +95,12 @@ def build_payload():
     return indices, failed
 
 
-def carry_over_missing(indices, failed):
-    """今回取得できなかった指標を、既存のJSONから引き継ぐ"""
-    if not failed or not OUT_PATH.exists():
-        return indices
-    with OUT_PATH.open(encoding="utf-8") as f:
-        prev = json.load(f)
-    prev_map = {ind["key"]: ind for ind in prev.get("indices", [])}
-    for key in failed:
-        if key in prev_map:
-            indices.append(prev_map[key])
-            print(f"  ({prev_map[key]['label']}は前回の値を引き継ぎました)")
-    # TICKERSの並び順に揃える
-    order = {key: i for i, (_, key, _, _) in enumerate(TICKERS)}
-    indices.sort(key=lambda ind: order.get(ind["key"], 999))
-    return indices
-
-
 def main():
     indices, failed = build_payload()
-    indices = carry_over_missing(indices, failed)
 
-    if not indices:
-        print("すべての指標の取得に失敗しました。既存のファイルは変更しません。")
+    # 古い値に新しい日付を付けないよう、1つでも欠けたら書き出さない
+    if failed:
+        print(f"取得できない指標がありました({', '.join(failed)})。既存のファイルは変更しません。")
         raise SystemExit(1)
 
     payload = {

@@ -1,7 +1,7 @@
 # rioの勝手にクオンツ分析
 
 米国個別株のクオンツ分析メディア。GitHub Pagesで公開している静的サイトで、
-株価・指標データは毎日自動で更新されます。
+トップページの市場データは火〜土の朝に自動で更新されます（銘柄ランキングなど、一部は手動更新です）。
 
 - 公開URL: https://rio-tatibana.github.io/rio-quant-report/
 - リポジトリ: `rio-tatibana/rio-quant-report`
@@ -26,8 +26,8 @@
 | ファイル | 内容 |
 |---|---|
 | `data/stocks.json` | 銘柄の株価データ |
-| `data/market_indices.json` | 主要株価指数 |
-| `data/market_regime.json` | マーケットレジーム（騰落レシオ・循環物色など） |
+| `data/market_indices.json` | 主要株価指数（GitHubが火〜土の朝に自動更新） |
+| `data/market_regime.json` | マーケットレジーム（騰落レシオ・循環物色など。GitHubが火〜土の朝に自動更新） |
 | `data/market_stress.json` | 米政府の金融ストレス指数（GitHubが火〜土の朝に自動更新） |
 | `data/fear_greed.json` | 以前のCNNの指数。画面では使っていない |
 | `data/minervini_report.json` | トレンドテンプレート診断の結果 |
@@ -38,8 +38,8 @@
 
 `scripts/` 配下のPythonスクリプトが、上記JSONを生成・更新します。
 
-- `fetch_market_indices.py` — 主要株価指数を取得
-- `fetch_market_regime.py` — マーケットレジームを算出
+- `fetch_market_indices.py` — 主要株価指数を取得（GitHub Actionsで自動実行）
+- `fetch_market_regime.py` — マーケットレジームを算出（GitHub Actionsで自動実行）
 - `fetch_market_stress.py` — 米政府の金融ストレス指数を取得（GitHub Actionsで自動実行）
 - `fetch_fear_greed.py` — 以前のCNNの指数を取得。画面では使っていない
 - `fetch_minervini_report.py` — トレンドテンプレート診断を実行

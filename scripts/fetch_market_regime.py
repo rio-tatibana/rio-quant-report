@@ -43,11 +43,11 @@ Yahoo Finance(非公式のチャートAPI)などから取得したデータを�
   もとにした独自の設計であり、証券会社等が定める公式な計算式ではありません。
   CNN Fear & Greed Index とは算出方法が異なるため、数値は一致しません。
   Yahoo FinanceもWikipediaも公式に公開されたAPIではないため、予告なく
-  使えなくなる可能性があります。取得に失敗した項目はスキップし、
-  残りの項目だけで総合スコアを算出します。
+  使えなくなる可能性があります。1つでもそろわない項目があった場合は、
+  data/market_regime.json を書き換えずに終了します(サイトは前回の値を表示します)。
 
 このスクリプトは git操作(add/commit/push)を一切行いません。
-生成物を確認してから、手動でコミット・pushしてください。
+保存と公開は .github/workflows/update-market-data.yml が自動で行います。
 """
 import datetime
 import json
@@ -65,6 +65,9 @@ SP500_LIST_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 
 # sparkエンドポイントは1回に20銘柄までしか受け付けない(50銘柄以上は400エラー)
 BATCH_SIZE = 20
+
+# S&P500(約503銘柄)のうち、これより少ない銘柄しか取れなかったら公開しない
+MIN_UNIVERSE = 450
 
 # 出来高加重トレンドを何営業日分で見るか(騰落レシオと同じ25日に揃えている)
 VOLUME_WINDOW = 25
@@ -498,8 +501,17 @@ def main():
         if s is not None
     ]
 
-    if not factors:
-        print("すべての項目の算出に失敗しました。既存のファイルは変更しません。")
+    # 一部だけ欠けたまま公開すると、欄が空になったり総合スコアの意味が変わったりする。
+    # 全部そろわないときは書き出さず、前回のファイルを残す。
+    missing = [lb for _, lb, s, _, _ in candidates if s is None]
+    if not constituent_rows or not focus:
+        missing.append("市場のトレンド・注目銘柄")
+    if breadth_detail and breadth_detail["universe"] < MIN_UNIVERSE:
+        missing.append(f"構成銘柄の株価({breadth_detail['universe']}銘柄のみ)")
+    if len(sectors) < len(SECTORS):
+        missing.append(f"セクター({len(sectors)}/{len(SECTORS)}件のみ)")
+    if missing:
+        print(f"そろわない項目がありました({'、'.join(missing)})。既存のファイルは変更しません。")
         raise SystemExit(1)
 
     # 「市場のトレンド」欄は、出来高の行を先頭に、構成銘柄から作った行を続ける
