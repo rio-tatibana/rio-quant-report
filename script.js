@@ -37,6 +37,38 @@ function renderSiteNav() {
 
 renderSiteNav();
 
+const isHomePage = ['', 'index.html'].includes(location.pathname.split('/').pop());
+
+// ホームを読み直したとき、ブラウザが覚えている前回の位置ではなく一番上から表示する。
+// 「戻る」で帰ってきたときや、メニューから #market などへ移動するときは対象外。
+function startHomeAtTopOnReload() {
+  const [entry] = performance.getEntriesByType('navigation');
+  if (!isHomePage || !entry || entry.type !== 'reload') return;
+  history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  // ページを離れるときに元の設定へ戻す（「戻る」での位置の復元を残すため）
+  window.addEventListener('pagehide', () => { history.scrollRestoration = 'auto'; });
+}
+
+startHomeAtTopOnReload();
+
+// ほかのページからホームの #market などで来たとき、上の欄の数字があとから入って
+// 目的の欄が下へずれるため、読み込み中の3秒間だけ位置を合わせ直す。操作されたらすぐやめる。
+function keepHashTargetInView() {
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  const main = document.querySelector('main');
+  const [entry] = performance.getEntriesByType('navigation');
+  if (!isHomePage || !target || !main || !entry || entry.type !== 'navigate') return;
+  const observer = new ResizeObserver(() => target.scrollIntoView({ behavior: 'instant' }));
+  const stop = () => observer.disconnect();
+  observer.observe(main);
+  ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((type) => window.addEventListener(type, stop, { once: true, passive: true }));
+  setTimeout(stop, 3000);
+}
+
+keepHashTargetInView();
+
 const navToggle = document.getElementById('navToggle');
 const sidebar = document.getElementById('sidebar');
 const sidebarBackdrop = document.getElementById('sidebarBackdrop');
