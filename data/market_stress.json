@@ -81,6 +81,14 @@
       "max_value": 3.71
     },
     {
+      "name": "2018年初めの急落",
+      "fall_pct": -10,
+      "bottom_date": "2018-02-08",
+      "bottom_value": -1.74,
+      "max_date": "2018-02-08",
+      "max_value": -1.74
+    },
+    {
       "name": "2018年末の急落",
       "fall_pct": -20,
       "bottom_date": "2018-12-24",
