@@ -267,6 +267,7 @@ a{color:inherit}
 .stress-high{color:var(--red-600)}
 .stress-mid{color:var(--amber-600)}
 .stress-low{color:var(--green-600)}
+#stressPanel .fng-score .val{font-size:36px}
 .stress-grid{grid-template-columns:repeat(5,1fr)}
 @media (max-width:1000px){.stress-grid{grid-template-columns:1fr 1fr}}
 /* 総合パネル */
