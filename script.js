@@ -153,10 +153,14 @@ function stressGauge(value) {
   const z = STRESS_ZONES[i];
   const inZone = Math.max(0, Math.min(1, (value - z.from) / (z.to - z.from)));
   const angle = (i + inZone) * 45;
-  const arcs = STRESS_ZONES.map((zone, n) => `<path class="${zone.cls}" d="M40 150A110 110 0 0 1 260 150" pathLength="100" stroke-dasharray="24.4 200" stroke-dashoffset="${-25 * n}"/>`).join('');
+  const point = (deg) => {
+    const t = (deg * Math.PI) / 180;
+    return `${(150 - 110 * Math.cos(t)).toFixed(1)} ${(150 - 110 * Math.sin(t)).toFixed(1)}`;
+  };
+  const arcs = STRESS_ZONES.map((zone, n) => `<path class="${zone.cls}" stroke="currentColor" d="M${point(45 * n)}A110 110 0 0 1 ${point(45 * n + 44)}"/>`).join('');
   return `
     <svg class="stress-gauge" viewBox="0 0 300 172" role="img" aria-label="金融ストレス指数 ${signed(value)}、${z.name}">
-      <g fill="none" stroke="currentColor" stroke-width="26">${arcs}</g>
+      <g fill="none" stroke-width="26">${arcs}</g>
       <g class="stress-ticks" text-anchor="middle"><text x="53" y="57">0</text><text x="150" y="20">2</text><text x="247" y="57">5</text></g>
       <path class="stress-needle" d="M150 145L62 150L150 155Z" transform="rotate(${angle.toFixed(1)} 150 150)"/>
       <circle class="stress-needle" cx="150" cy="150" r="8"/>
