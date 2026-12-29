@@ -1,7 +1,7 @@
 # rioの勝手にクオンツ分析
 
 米国個別株のクオンツ分析メディア。GitHub Pagesで公開している静的サイトで、
-トップページの市場データは火〜土の朝に自動で更新されます（銘柄ランキングなど、一部は手動更新です）。
+トップページの市場データは火〜土の朝に自動で更新されます。
 
 - 公開URL: https://rio-tatibana.github.io/rio-quant-report/
 - リポジトリ: `rio-tatibana/rio-quant-report`
@@ -10,14 +10,13 @@
 
 | ファイル | 内容 |
 |---|---|
-| `index.html` | トップページ（マーケット概況・セクター別パフォーマンス・市場シグナル・銘柄ランキング・分析手法・サイトについて） |
+| `index.html` | トップページ（マーケット概況・セクター別パフォーマンス・市場シグナル・分析手法・サイトについて） |
 | `daily-report.html` | デイリーレポート（値動き上位5銘柄） |
-| `minervini-report.html` | トレンドテンプレート診断（ミネルヴィニの条件による銘柄診断） |
 | `golden-cross-report.html` | ゴールデンクロス銘柄スクリーニング |
 | `energy-peers-report.html` | エネルギー同業比較（VLO/XOM/CVX/MPC/PSX） |
 
 共通ファイル: `style.css`（デザイン）、`script.js`（トップページの動作）
-ページ専用: `minervini-report.js`、`golden-cross-report.js`
+ページ専用: `golden-cross-report.js`
 
 ## データ
 
@@ -25,12 +24,10 @@
 
 | ファイル | 内容 |
 |---|---|
-| `data/stocks.json` | 銘柄の株価データ |
 | `data/market_indices.json` | 主要株価指数（GitHubが火〜土の朝に自動更新） |
 | `data/market_regime.json` | マーケットレジーム（騰落レシオ・循環物色など。GitHubが火〜土の朝に自動更新） |
 | `data/market_stress.json` | 米政府の金融ストレス指数（GitHubが火〜土の朝に自動更新） |
 | `data/fear_greed.json` | 以前のCNNの指数。画面では使っていない |
-| `data/minervini_report.json` | トレンドテンプレート診断の結果 |
 | `data/golden_cross/` | ゴールデンクロス銘柄（`YYYYMMDD.json` と `index.json`） |
 | `data/portfolio.json` | ポートフォリオ |
 
@@ -42,7 +39,6 @@
 - `fetch_market_regime.py` — マーケットレジームを算出（GitHub Actionsで自動実行）
 - `fetch_market_stress.py` — 米政府の金融ストレス指数を取得（GitHub Actionsで自動実行）
 - `fetch_fear_greed.py` — 以前のCNNの指数を取得。画面では使っていない
-- `fetch_minervini_report.py` — トレンドテンプレート診断を実行
 - `publish_golden_cross_report.py` — ゴールデンクロス銘柄を抽出して公開
 
 ## 自動更新の仕組み

@@ -341,7 +341,7 @@ footer{background:var(--navy-900);color:var(--text-inverse-secondary);padding:36
 .copyright{grid-column:1/-1;border-top:1px solid var(--navy-700);padding-top:16px;font:var(--text-caption)}
 
 /* =========================================================================
-   銘柄スクリーニングのレポート（minervini-report.html）
+   銘柄スクリーニングのレポート（golden-cross-report.html など）
    ========================================================================= */
 .report-hero{background:var(--navy-900);color:var(--text-inverse);padding:48px 0 40px}
 .report-hero h1{font:var(--text-display);font-size:32px;margin:14px 0 16px;color:var(--text-inverse)}
