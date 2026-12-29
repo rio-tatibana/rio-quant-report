@@ -129,93 +129,72 @@ document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click
   renderTable(stockData, sortBy);
 }));
 
-// ===== CNN Fear & Greed Index（市場シグナル） =====
+// ===== 米政府の金融ストレス指数（市場シグナル） =====
+// データは scripts/fetch_market_stress.py が作る data/market_stress.json
 
-// 基準日時を「2026年8月29日」の形にする（CNNはUTC、表示は日本時間）
-function fmtAsOf(iso) {
-  const d = new Date(iso);
-  if (isNaN(d)) return '';
-  return `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日`;
+// 0が平均。±0.5の範囲を「ほぼ平均」とするのは、このサイト独自の目安
+function stressBand(value) {
+  if (value > 0.5) return { cls: 'stress-high', text: '平均より不安が強い' };
+  if (value < -0.5) return { cls: 'stress-low', text: '平均より落ち着いている' };
+  return { cls: 'stress-mid', text: 'ほぼ平均' };
 }
 
-function renderFearGreed(data) {
-  const panel = document.getElementById('fngPanel');
-  const grid = document.getElementById('fngSignals');
-  if (!panel || !grid) return;
+function signed(value) {
+  return `${value > 0 ? '+' : ''}${value.toFixed(2)}`;
+}
 
-  const prev = [
-    ['前日', data.previous_close],
-    ['1週間前', data.previous_1_week],
-    ['1ヶ月前', data.previous_1_month],
-    ['1年前', data.previous_1_year],
-  ];
+// 「2026-12-24」を「2026年12月24日」にする
+function stressDate(text) {
+  const [y, m, d] = text.split('-').map(Number);
+  return `${y}年${m}月${d}日`;
+}
+
+function renderMarketStress(data) {
+  const panel = document.getElementById('stressPanel');
+  const grid = document.getElementById('stressSignals');
+  if (!panel || !grid) return;
+  const band = stressBand(data.value);
 
   panel.innerHTML = `
     <div class="fng-main">
-      <div class="fng-score ${data.band}">
-        <span class="val">${data.score}</span>
-        <span class="max">/ 100</span>
+      <div class="fng-score ${band.cls}">
+        <span class="val">${signed(data.value)}</span>
+        <span class="max">0が平均</span>
       </div>
       <div class="fng-summary">
-        <span class="fng-rating ${data.band}">${data.rating_ja}</span>
-        <p>CNNが7つの指標から算出する、市場心理の指数です。0に近いほど「恐怖（弱気）」、100に近いほど「強欲（強気）」を表します。</p>
+        <span class="fng-rating ${band.cls}">${band.text}</span>
+        <p>米財務省の調査部門（OFR）が33種類の市場データから計算する、金融市場の不安の強さです。プラスが大きいほど不安が強く、マイナスが大きいほど落ち着いています。</p>
         <div class="fng-history">
-          ${prev.map(([label, v]) => `<div><span>${label}</span><b class="${bandOf(v)}">${v}</b></div>`).join('')}
+          ${data.history.map((h) => `<div><span>${h.label}</span><b class="${stressBand(h.value).cls}">${signed(h.value)}</b></div>`).join('')}
         </div>
-        <small class="fng-asof">${fmtAsOf(data.as_of)}時点</small>
+        <small class="fng-asof">${stressDate(data.as_of)}の数字（公式の公開は2営業日遅れ）</small>
       </div>
     </div>
   `;
 
-  grid.innerHTML = data.indicators.map((ind) => `
+  grid.innerHTML = data.categories.map((c) => `
     <div class="signal">
-      <span>${ind.label_ja}</span>
-      <strong class="${ind.band}">${ind.rating_ja}</strong>
-      <div class="meter"><i class="${ind.band}" style="width:${ind.score}%"></i></div>
-      <small>${ind.score} / 100　${ind.note_ja}</small>
-      ${rawLine(ind)}
+      <span>${c.label}</span>
+      <strong>${signed(c.value)}</strong>
+      <small>${c.note}</small>
     </div>
   `).join('');
 }
 
-// VIX・プット/コール比率の「実測値」を、スコアの下に小さく添える
-function rawLine(ind) {
-  if (!ind.raw) return '';
-  if (ind.key === 'market_volatility_vix') {
-    const r = ind.raw;
-    const diff = r.previous_close != null ? r.value - r.previous_close : null;
-    const diffTxt = diff == null ? '' : `　（前日比 ${diff >= 0 ? '+' : ''}${diff.toFixed(2)}）`;
-    return `<small class="fng-raw">実測値：VIX ${r.value}${diffTxt}</small>`;
-  }
-  if (ind.key === 'put_call_options') {
-    const r = ind.raw;
-    const eq = r.equity_ratio != null ? `　（個別株のみ：${r.equity_ratio}）` : '';
-    return `<small class="fng-raw">実測値：${r.source} ${r.ratio}${eq}（${r.as_of}）</small>`;
-  }
-  return '';
-}
-
-// スコアから fear / neutral / greed を判定（過去値の色分け用）
-function bandOf(score) {
-  if (score < 45) return 'fear';
-  if (score > 55) return 'greed';
-  return 'neutral';
-}
-
-async function loadFearGreed() {
-  const panel = document.getElementById('fngPanel');
+async function loadMarketStress() {
+  const panel = document.getElementById('stressPanel');
   if (!panel) return; // 市場シグナル欄が無いページでは何もしない
   try {
-    const res = await fetch('data/fear_greed.json');
+    const res = await fetch('data/market_stress.json');
     if (!res.ok) throw new Error('Network response was not ok');
-    renderFearGreed(await res.json());
+    renderMarketStress(await res.json());
   } catch (err) {
-    console.error('Error loading fear & greed data:', err);
+    console.error('Error loading market stress data:', err);
     panel.innerHTML = '<p style="padding:20px;color:var(--text-tertiary)">市場シグナルのデータを読み込めませんでした。</p>';
   }
 }
 
-document.addEventListener('DOMContentLoaded', loadFearGreed);
+document.addEventListener('DOMContentLoaded', loadMarketStress);
 
 // ===== 本日のマーケット(主要指数) =====
 

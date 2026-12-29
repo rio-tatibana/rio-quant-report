@@ -1,0 +1,40 @@
+name: Update market stress index
+
+# 米政府の金融ストレス指数を、火〜土の朝7:23ごろ（日本時間）に取り込む。
+# 数字が変わったときだけ data/market_stress.json を保存する。
+# 止めたいときは、GitHubの Actions 画面でこの項目を開き「Disable workflow」を押す。
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 22 * * 1-5'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-market-stress
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Fetch the index
+        run: python scripts/fetch_market_stress.py
+      - name: Save only when the data changed
+        run: |
+          git add data/market_stress.json
+          if git diff --cached --quiet; then
+            echo "変更なし"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update market stress index"
+          git pull --rebase
+          git push

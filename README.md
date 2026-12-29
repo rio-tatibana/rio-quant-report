@@ -28,7 +28,8 @@
 | `data/stocks.json` | 銘柄の株価データ |
 | `data/market_indices.json` | 主要株価指数 |
 | `data/market_regime.json` | マーケットレジーム（騰落レシオ・循環物色など） |
-| `data/fear_greed.json` | CNN Fear & Greed Index（出典を明記のうえ引用） |
+| `data/market_stress.json` | 米政府の金融ストレス指数（GitHubが火〜土の朝に自動更新） |
+| `data/fear_greed.json` | 以前のCNNの指数。画面では使っていない |
 | `data/minervini_report.json` | トレンドテンプレート診断の結果 |
 | `data/golden_cross/` | ゴールデンクロス銘柄（`YYYYMMDD.json` と `index.json`） |
 | `data/portfolio.json` | ポートフォリオ |
@@ -39,7 +40,8 @@
 
 - `fetch_market_indices.py` — 主要株価指数を取得
 - `fetch_market_regime.py` — マーケットレジームを算出
-- `fetch_fear_greed.py` — Fear & Greed Index を取得
+- `fetch_market_stress.py` — 米政府の金融ストレス指数を取得（GitHub Actionsで自動実行）
+- `fetch_fear_greed.py` — 以前のCNNの指数を取得。画面では使っていない
 - `fetch_minervini_report.py` — トレンドテンプレート診断を実行
 - `publish_golden_cross_report.py` — ゴールデンクロス銘柄を抽出して公開
 
