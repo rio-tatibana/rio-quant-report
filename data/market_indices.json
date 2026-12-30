@@ -3,40 +3,40 @@
     {
       "key": "sp500",
       "label": "S&P 500",
-      "value": "7,418.97",
-      "change_pct": -0.16
+      "value": "7,393.40",
+      "change_pct": -0.34
     },
     {
       "key": "nasdaq100",
       "label": "Nasdaq 100",
-      "value": "27,924.63",
-      "change_pct": -0.28
+      "value": "27,755.77",
+      "change_pct": -0.6
     },
     {
       "key": "dow",
       "label": "Dow Jones",
-      "value": "50,481.92",
-      "change_pct": -0.11
+      "value": "50,455.94",
+      "change_pct": -0.05
     },
     {
       "key": "vix",
       "label": "VIX",
-      "value": "15.43",
-      "change_pct": 4.12
+      "value": "15.55",
+      "change_pct": 0.78
     },
     {
       "key": "treasury10y",
       "label": "10Y Treasury",
-      "value": "5.04%",
-      "change_pct": 0.16
+      "value": "5.06%",
+      "change_pct": 0.56
     },
     {
       "key": "usdjpy",
       "label": "USD/JPY",
-      "value": "162.72",
-      "change_pct": 0.03
+      "value": "162.76",
+      "change_pct": 0.04
     }
   ],
   "source_name": "Yahoo Finance",
-  "generated_at": "2026-12-29T16:03:45+09:00"
+  "generated_at": "2026-12-30T12:01:45+09:00"
 }
