@@ -1,82 +1,81 @@
 {
-  "total_score": 65.4,
-  "regime": "Risk-On",
-  "regime_ja": "リスクオン",
+  "total_score": 57.7,
+  "regime": "Neutral",
+  "regime_ja": "中立",
   "factors": [
     {
       "key": "trend",
       "label": "トレンド",
-      "score": 49.8,
+      "score": 45.7,
       "band": "mid",
       "note": "S&P500の50日・200日移動平均からの乖離",
       "detail": {
-        "ma50_dev_pct": -0.01,
-        "ma200_dev_pct": -0.07
+        "ma50_dev_pct": -0.75,
+        "ma200_dev_pct": -0.95
       }
     },
     {
       "key": "volume_trend",
       "label": "出来高を伴ったトレンド",
-      "score": 88.5,
-      "band": "strong",
+      "score": 54.2,
+      "band": "mid",
       "note": "S&P500の25日「出来高加重の日次騰落率」",
       "detail": {
         "window_days": 25,
-        "weighted_return_pct": 0.325,
-        "simple_return_pct": 0.281,
-        "up_volume_share_pct": 58.5,
+        "weighted_return_pct": 0.102,
+        "simple_return_pct": 0.059,
+        "up_volume_share_pct": 54.8,
         "volume_backed": true
       }
     },
     {
       "key": "breadth",
       "label": "市場の広がり（騰落レシオ）",
-      "score": 92.4,
+      "score": 70.4,
       "band": "strong",
       "note": "S&P500全構成銘柄の25日騰落レシオ",
       "detail": {
-        "ad_ratio": 125.4,
+        "ad_ratio": 112.2,
         "universe": 503,
-        "advances": 6978,
-        "declines": 5564,
-        "overbought": true
+        "advances": 6633,
+        "declines": 5910
       }
     },
     {
       "key": "rotation",
       "label": "循環物色",
-      "score": 28.0,
+      "score": 23.6,
       "band": "weak",
       "note": "景気敏感セクターとディフェンシブセクターの騰落率の差",
       "detail": {
-        "spread_1m_pt": 1.07,
-        "spread_3m_pt": -8.12,
+        "spread_1m_pt": 0.1,
+        "spread_3m_pt": -8.53,
         "top": [
           {
             "label": "コミュニケーション",
-            "return_1m_pct": 7.95
+            "return_1m_pct": 4.8
           },
           {
             "label": "情報技術",
-            "return_1m_pct": 3.84
+            "return_1m_pct": 2.1
           },
           {
-            "label": "エネルギー",
-            "return_1m_pct": 2.34
+            "label": "不動産",
+            "return_1m_pct": 1.37
           }
         ],
         "bottom": [
           {
             "label": "金融",
-            "return_1m_pct": -2.08
+            "return_1m_pct": -2.53
           },
           {
             "label": "生活必需品",
-            "return_1m_pct": -3.71
+            "return_1m_pct": -3.41
           },
           {
             "label": "素材",
-            "return_1m_pct": -4.16
+            "return_1m_pct": -5.23
           }
         ]
       }
@@ -84,144 +83,144 @@
     {
       "key": "volatility",
       "label": "ボラティリティ",
-      "score": 75.7,
+      "score": 93.7,
       "band": "strong",
       "note": "VIXの過去1年レンジ内での位置（落ち着きすぎも減点）",
       "detail": {
-        "vix": 15.55,
-        "percentile_1y": 18.8
+        "vix": 16.82,
+        "percentile_1y": 39.2
       }
     },
     {
       "key": "rates",
       "label": "金利（イールドカーブ）",
-      "score": 58.0,
+      "score": 58.4,
       "band": "mid",
       "note": "10年債利回り - 3ヶ月債利回り",
       "detail": {
         "yield_10y": 5.06,
-        "yield_3m": 4.33,
-        "spread": 0.74
+        "yield_3m": 4.3,
+        "spread": 0.75
       }
     }
   ],
   "trend_rows": [
     {
       "label": "出来高を伴った上昇／下落（25日）",
-      "pos_pct": 58.5,
-      "value": "58% / 42%"
+      "pos_pct": 54.8,
+      "value": "55% / 45%"
     },
     {
       "label": "値上がり／値下がり銘柄数（前日比）",
-      "pos_pct": 41.5,
-      "value": "41% / 59%"
+      "pos_pct": 13.5,
+      "value": "14% / 86%"
     },
     {
       "label": "50日移動平均線超え",
-      "pos_pct": 50.1,
-      "value": "50% / 50%"
+      "pos_pct": 42.1,
+      "value": "42% / 58%"
     },
     {
       "label": "200日移動平均線超え",
-      "pos_pct": 56.6,
-      "value": "57% / 43%"
+      "pos_pct": 53.8,
+      "value": "54% / 46%"
     },
     {
       "label": "52週高値／安値更新",
-      "pos_pct": 94.1,
-      "value": "16銘柄 / 1銘柄"
+      "pos_pct": 71.4,
+      "value": "10銘柄 / 4銘柄"
     }
   ],
   "sectors": [
     {
-      "symbol": "XLE",
-      "label": "エネルギー",
-      "change_1d_pct": 1.3,
-      "change_1m_pct": 2.34
-    },
-    {
-      "symbol": "XLB",
-      "label": "素材",
-      "change_1d_pct": 0.22,
-      "change_1m_pct": -4.16
-    },
-    {
       "symbol": "XLV",
       "label": "ヘルスケア",
-      "change_1d_pct": 0.2,
-      "change_1m_pct": -1.35
-    },
-    {
-      "symbol": "XLF",
-      "label": "金融",
-      "change_1d_pct": -0.02,
-      "change_1m_pct": -2.08
-    },
-    {
-      "symbol": "XLP",
-      "label": "生活必需品",
-      "change_1d_pct": -0.06,
-      "change_1m_pct": -3.71
+      "change_1d_pct": -0.56,
+      "change_1m_pct": -1.42
     },
     {
       "symbol": "XLY",
       "label": "一般消費財",
-      "change_1d_pct": -0.08,
-      "change_1m_pct": -1.29
-    },
-    {
-      "symbol": "XLU",
-      "label": "公益事業",
-      "change_1d_pct": -0.09,
-      "change_1m_pct": -0.32
-    },
-    {
-      "symbol": "XLI",
-      "label": "資本財",
-      "change_1d_pct": -0.31,
-      "change_1m_pct": 2.16
+      "change_1d_pct": -0.62,
+      "change_1m_pct": -2.17
     },
     {
       "symbol": "XLK",
       "label": "情報技術",
-      "change_1d_pct": -0.62,
-      "change_1m_pct": 3.84
+      "change_1d_pct": -0.63,
+      "change_1m_pct": 2.1
+    },
+    {
+      "symbol": "XLE",
+      "label": "エネルギー",
+      "change_1d_pct": -0.7,
+      "change_1m_pct": 0.72
+    },
+    {
+      "symbol": "XLI",
+      "label": "資本財",
+      "change_1d_pct": -0.73,
+      "change_1m_pct": 0.56
+    },
+    {
+      "symbol": "XLF",
+      "label": "金融",
+      "change_1d_pct": -0.96,
+      "change_1m_pct": -2.53
+    },
+    {
+      "symbol": "XLP",
+      "label": "生活必需品",
+      "change_1d_pct": -1.28,
+      "change_1m_pct": -3.41
     },
     {
       "symbol": "XLRE",
       "label": "不動産",
-      "change_1d_pct": -0.69,
-      "change_1m_pct": 1.65
+      "change_1d_pct": -1.29,
+      "change_1m_pct": 1.37
     },
     {
       "symbol": "XLC",
       "label": "コミュニケーション",
-      "change_1d_pct": -0.84,
-      "change_1m_pct": 7.95
+      "change_1d_pct": -1.31,
+      "change_1m_pct": 4.8
+    },
+    {
+      "symbol": "XLU",
+      "label": "公益事業",
+      "change_1d_pct": -1.35,
+      "change_1m_pct": -1.29
+    },
+    {
+      "symbol": "XLB",
+      "label": "素材",
+      "change_1d_pct": -1.7,
+      "change_1m_pct": -5.23
     }
   ],
   "focus": [
     {
-      "symbol": "MRNA",
-      "change_pct": 6.89
-    },
-    {
       "symbol": "OKTA",
-      "change_pct": 4.99
+      "change_pct": 4.76
     },
     {
-      "symbol": "AKAM",
-      "change_pct": 4.02
+      "symbol": "GEN",
+      "change_pct": 4.59
     },
     {
-      "symbol": "VLO",
-      "change_pct": 3.18
+      "symbol": "ABT",
+      "change_pct": 4.17
     },
     {
-      "symbol": "PSX",
-      "change_pct": 3.11
+      "symbol": "DDOG",
+      "change_pct": 3.79
+    },
+    {
+      "symbol": "MRNA",
+      "change_pct": 3.54
     }
   ],
   "source_name": "Yahoo Finance",
-  "generated_at": "2026-12-30T12:01:55+09:00"
+  "generated_at": "2026-12-31T12:06:50+09:00"
 }
