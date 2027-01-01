@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-28",
-  "value": -2.32,
+  "as_of": "2026-12-29",
+  "value": -2.38,
   "history": [
     {
       "label": "前の営業日",
-      "date": "2026-12-25",
-      "value": -2.39
+      "date": "2026-12-28",
+      "value": -2.32
     },
     {
       "label": "1週間前",
-      "date": "2026-12-21",
-      "value": -2.24
+      "date": "2026-12-22",
+      "value": -2.15
     },
     {
       "label": "1か月前",
@@ -19,8 +19,8 @@
     },
     {
       "label": "1年前",
-      "date": "2025-12-26",
-      "value": -2.86
+      "date": "2025-12-29",
+      "value": -2.71
     }
   ],
   "categories": [
@@ -34,13 +34,13 @@
       "key": "Equity valuation",
       "label": "株価の水準",
       "note": "株の割高・割安から見た不安",
-      "value": -0.37
+      "value": -0.38
     },
     {
       "key": "Funding",
       "label": "資金調達の厳しさ",
       "note": "銀行などが資金を集めにくいほど上がる",
-      "value": -0.14
+      "value": -0.15
     },
     {
       "key": "Safe assets",
@@ -52,7 +52,7 @@
       "key": "Volatility",
       "label": "値動きの荒さ",
       "note": "株・金利・為替などの揺れの大きさ",
-      "value": -0.71
+      "value": -0.76
     }
   ],
   "shocks": [
