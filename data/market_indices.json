@@ -22,7 +22,7 @@
       "key": "vix",
       "label": "VIX",
       "value": "17.69",
-      "change_pct": 5.17
+      "change_pct": 0.0
     },
     {
       "key": "treasury10y",
@@ -33,10 +33,10 @@
     {
       "key": "usdjpy",
       "label": "USD/JPY",
-      "value": "162.86",
-      "change_pct": 0.07
+      "value": "162.55",
+      "change_pct": -0.12
     }
   ],
   "source_name": "Yahoo Finance",
-  "generated_at": "2027-01-01T12:16:58+09:00"
+  "generated_at": "2027-01-02T11:56:20+09:00"
 }

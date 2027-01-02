@@ -1,5 +1,5 @@
 {
-  "total_score": 50.4,
+  "total_score": 50.0,
   "regime": "Neutral",
   "regime_ja": "中立",
   "factors": [
@@ -17,14 +17,14 @@
     {
       "key": "volume_trend",
       "label": "出来高を伴ったトレンド",
-      "score": 52.9,
+      "score": 50.4,
       "band": "mid",
       "note": "S&P500の25日「出来高加重の日次騰落率」",
       "detail": {
         "window_days": 25,
-        "weighted_return_pct": 0.094,
+        "weighted_return_pct": 0.077,
         "simple_return_pct": 0.043,
-        "up_volume_share_pct": 55.2,
+        "up_volume_share_pct": 54.3,
         "volume_backed": true
       }
     },
@@ -83,12 +83,12 @@
     {
       "key": "volatility",
       "label": "ボラティリティ",
-      "score": 74.9,
+      "score": 75.1,
       "band": "strong",
       "note": "VIXの過去1年レンジ内での位置（落ち着きすぎも減点）",
       "detail": {
         "vix": 17.69,
-        "percentile_1y": 51.8
+        "percentile_1y": 51.6
       }
     },
     {
@@ -107,8 +107,8 @@
   "trend_rows": [
     {
       "label": "出来高を伴った上昇／下落（25日）",
-      "pos_pct": 55.2,
-      "value": "55% / 45%"
+      "pos_pct": 54.3,
+      "value": "54% / 46%"
     },
     {
       "label": "値上がり／値下がり銘柄数（前日比）",
@@ -222,5 +222,5 @@
     }
   ],
   "source_name": "Yahoo Finance",
-  "generated_at": "2027-01-01T12:17:02+09:00"
+  "generated_at": "2027-01-02T11:56:25+09:00"
 }
